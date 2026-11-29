@@ -1,13 +1,40 @@
 {
   "schemaVersion": "1.0.0",
-  "detectedAt": "2026-11-28T11:59:23.716Z",
+  "detectedAt": "2026-11-29T12:11:50.178Z",
   "changes": [
     {
-      "id": "single-bed",
-      "title": "Single Bed",
+      "id": "leviathanawakens-poster",
+      "title": "LeviathanAwakens Poster",
       "change": "updated",
-      "previousRevisionId": 24943,
-      "revisionId": 28556,
+      "previousRevisionId": 24481,
+      "revisionId": 29470,
+      "previousStatus": "wiki-backed",
+      "status": "wiki-backed"
+    },
+    {
+      "id": "pioneer-hull-plate",
+      "title": "Pioneer Hull Plate",
+      "change": "updated",
+      "previousRevisionId": 24627,
+      "revisionId": 29466,
+      "previousStatus": "wiki-backed",
+      "status": "wiki-backed"
+    },
+    {
+      "id": "round-room",
+      "title": "Round Room",
+      "change": "updated",
+      "previousRevisionId": 27245,
+      "revisionId": 28652,
+      "previousStatus": "wiki-backed",
+      "status": "wiki-backed"
+    },
+    {
+      "id": "seamoth-model",
+      "title": "Seamoth Model",
+      "change": "updated",
+      "previousRevisionId": 28237,
+      "revisionId": 29467,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     }

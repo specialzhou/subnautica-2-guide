@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-30T13:59:14.751Z",
+  "generatedAt": "2026-12-01T21:33:28.301Z",
   "source": {
     "name": "Subnautica 2 Wiki localized game-data index",
     "url": "https://subnautica2-wiki.com/en/items",
     "note": "Imported names use the site's localized game-data index. Explicit community translations fill records absent from that index. Missing translations gracefully fall back to English."
   },
   "counts": {
-    "recordNames": 288,
-    "total": 416,
+    "recordNames": 300,
+    "total": 430,
     "imported": 312,
     "community": 84,
-    "fallback": 20
+    "fallback": 34
   },
   "names": {
     "Advanced Battery": {
@@ -2408,6 +2408,18 @@
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     },
+    "Axum Trash Can": {
+      "zh-cn": "Axum Trash Can",
+      "ru": "Axum Trash Can",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
+    "Caustic Lye": {
+      "zh-cn": "Caustic Lye",
+      "ru": "Caustic Lye",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
     "Coat Rack": {
       "zh-cn": "Coat Rack",
       "ru": "Coat Rack",
@@ -2423,6 +2435,12 @@
     "Cooked Sea Olive": {
       "zh-cn": "Cooked Sea Olive",
       "ru": "Cooked Sea Olive",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
+    "Cradle Rootstar": {
+      "zh-cn": "Cradle Rootstar",
+      "ru": "Cradle Rootstar",
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     },
@@ -2444,15 +2462,33 @@
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     },
+    "Hydraulic Bulb": {
+      "zh-cn": "Hydraulic Bulb",
+      "ru": "Hydraulic Bulb",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
     "Intermediary Basin": {
       "zh-cn": "Intermediary Basin",
       "ru": "Intermediary Basin",
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     },
+    "Jellyfish B": {
+      "zh-cn": "Jellyfish B",
+      "ru": "Jellyfish B",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
     "Leapfrog Pistons": {
       "zh-cn": "Leapfrog Pistons",
       "ru": "Leapfrog Pistons",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
+    "Methane Clathrate": {
+      "zh-cn": "Methane Clathrate",
+      "ru": "Methane Clathrate",
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     },
@@ -2486,6 +2522,30 @@
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     },
+    "Raythorn": {
+      "zh-cn": "Raythorn",
+      "ru": "Raythorn",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
+    "Rift Jelly": {
+      "zh-cn": "Rift Jelly",
+      "ru": "Rift Jelly",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
+    "Sea Olive": {
+      "zh-cn": "Sea Olive",
+      "ru": "Sea Olive",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
+    "Snorkelback": {
+      "zh-cn": "Snorkelback",
+      "ru": "Snorkelback",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
     "Tadpole Rug": {
       "zh-cn": "Tadpole Rug",
       "ru": "Tadpole Rug",
@@ -2498,15 +2558,39 @@
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     },
+    "Tar Crab": {
+      "zh-cn": "Tar Crab",
+      "ru": "Tar Crab",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
     "Tar Flats": {
       "zh-cn": "Tar Flats",
       "ru": "Tar Flats",
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     },
+    "Tar Graphene": {
+      "zh-cn": "Tar Graphene",
+      "ru": "Tar Graphene",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
     "Tar Trenches": {
       "zh-cn": "Tar Trenches",
       "ru": "Tar Trenches",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
+    "Trash Can": {
+      "zh-cn": "Trash Can",
+      "ru": "Trash Can",
+      "provenance": "fallback-untranslated",
+      "sourceUrl": null
+    },
+    "Trench Lantern": {
+      "zh-cn": "Trench Lantern",
+      "ru": "Trench Lantern",
       "provenance": "fallback-untranslated",
       "sourceUrl": null
     }

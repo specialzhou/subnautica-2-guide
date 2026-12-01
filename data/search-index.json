@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T12:11:50.178Z",
-  "count": 350,
+  "generatedAt": "2026-12-01T21:33:21.614Z",
+  "count": 363,
   "entries": [
     {
       "title": "Start here",
@@ -216,15 +216,15 @@
       "title": "Atacamite",
       "type": "Item",
       "href": "guide/items/atacamite.html",
-      "terms": "Atacamite Metal Farm Atacamite Atacamite Deposit * Karakorum Metal Farms * Karakorum Power Plant",
+      "terms": "Atacamite Metal Farm Atacamite Atacamite Deposit * Great Jaw Farms * Homestead Ruins * Karakorum Metal Farms * Root Canyon",
       "image": "https://wiki.subnautica.com/sn2/images/Atacamite.png?fbc02",
       "localizedTitles": {
         "zh-cn": "氯铜矿",
         "ru": "Атакамит"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 喀喇昆仑发电站 氯铜矿矿床 金属农场 氯铜矿",
-        "ru": "Металлические фермы Каракорума Электростанция Каракорума Месторождение атакамита Металлическая ферма Атакамит"
+        "zh-cn": "喀喇昆仑金属农场 氯铜矿矿床 Great Jaw Farms Homestead Ruins 根系峡谷 金属农场 巨颚贝 氯铜矿",
+        "ru": "Металлические фермы Каракорума Месторождение атакамита Great Jaw Farms Homestead Ruins Корневой каньон Металлическая ферма Устрица-живоглот Атакамит"
       }
     },
     {
@@ -333,18 +333,18 @@
       }
     },
     {
-      "title": "Axum Trashcan",
+      "title": "Axum Trash Can",
       "type": "Item",
-      "href": "guide/items/axum-trashcan.html",
-      "terms": "Axum Trashcan Habitat Builder Strontium Germanium Ingot Titanium",
+      "href": "guide/items/axum-trash-can.html",
+      "terms": "Axum Trash Can Habitat Builder Strontium Germanium Ingot Titanium",
       "image": null,
       "localizedTitles": {
-        "zh-cn": "阿克苏姆垃圾桶",
-        "ru": "Аксумская урна"
+        "zh-cn": "Axum Trash Can",
+        "ru": "Axum Trash Can"
       },
       "localizedTerms": {
-        "zh-cn": "栖息所建造器 锗锭 阿克苏姆垃圾桶 锶 垃圾桶 钛",
-        "ru": "Строитель Слиток германия Аксумская урна Стронций Урна Титан"
+        "zh-cn": "栖息所建造器 锗锭 Axum Trash Can 锶 Trash Can 钛",
+        "ru": "Строитель Слиток германия Axum Trash Can Стронций Trash Can Титан"
       }
     },
     {
@@ -502,7 +502,7 @@
       "type": "Item",
       "href": "guide/items/bioscanner.html",
       "terms": "Bioscanner Modification Station Scanner Enameled Glass Conduit Crystal Crafting (Modification Station)",
-      "image": "https://wiki.subnautica.com/sn2/images/Bioscanner.png?fbc02",
+      "image": "https://wiki.subnautica.com/sn2/images/Bioscanner.png?1a842",
       "localizedTitles": {
         "zh-cn": "生物扫描仪",
         "ru": "Биосканер"
@@ -547,7 +547,7 @@
       "type": "Item",
       "href": "guide/items/cavitation-muffler.html",
       "terms": "Cavitation Muffler Modification Station Titanium Strontium Crafting",
-      "image": "https://wiki.subnautica.com/sn2/images/Cavitation_Muffler.png?6eee9",
+      "image": "https://wiki.subnautica.com/sn2/images/Cavitation_Muffler.png?ada7d",
       "localizedTitles": {
         "zh-cn": "空化消声器",
         "ru": "Гаситель кавитации"
@@ -561,15 +561,15 @@
       "title": "Celestine",
       "type": "Item",
       "href": "guide/items/celestine.html",
-      "terms": "Celestine Metal Farm Celestine Celestine Deposit * Intermediary Basin * Needler Nest * Karakorum Power Plant * Root Canyon * Karakorum Metal Farms",
+      "terms": "Celestine Metal Farm Celestine Celestine Deposit * Intermediary Basin * Karakorum Metal Farms * Overgrown Ruins * Root Canyon * Tar Flats",
       "image": "https://wiki.subnautica.com/sn2/images/Celestine.png?fbc02",
       "localizedTitles": {
         "zh-cn": "天青石",
         "ru": "Целестин"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 喀喇昆仑发电站 Intermediary Basin 天青石矿床 根系峡谷 金属农场 天青石",
-        "ru": "Металлические фермы Каракорума Электростанция Каракорума Intermediary Basin Месторождение целестина Корневой каньон Металлическая ферма Целестин"
+        "zh-cn": "喀喇昆仑金属农场 Intermediary Basin 天青石矿床 蔓生遗迹 根系峡谷 金属农场 天青石 Tar Flats",
+        "ru": "Металлические фермы Каракорума Intermediary Basin Месторождение целестина Заросшие руины Корневой каньон Металлическая ферма Целестин Tar Flats"
       }
     },
     {
@@ -808,23 +808,23 @@
         "ru": "Cooked Sea Olive"
       },
       "localizedTerms": {
-        "zh-cn": "Cooked Sea Olive 装配台",
-        "ru": "Cooked Sea Olive Изготовитель"
+        "zh-cn": "Cooked Sea Olive 装配台 Sea Olive",
+        "ru": "Cooked Sea Olive Изготовитель Sea Olive"
       }
     },
     {
       "title": "Copper",
       "type": "Item",
       "href": "guide/items/copper.html",
-      "terms": "Copper Metal Farm Copper Copper Node, Copper Deposit * Shallows * Dolerite Spires * Plateaus * Graveyard * Necrolei Hills * Lead Zone * Intermediary Basin * Overgrown Ruins * Needler Nest",
+      "terms": "Copper Metal Farm Copper Copper Node, Copper Deposit * Collection Zone * Dolerite Spires * Graveyard * Great Jaw Farms * Homestead Ruins * Intermediary Basin * Lead Zone * Necrolei Hills * Overgrown Ruins * Plateaus * Shallows * Tar Flats * Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Copper.png?98ca9",
       "localizedTitles": {
         "zh-cn": "铜",
         "ru": "Медь"
       },
       "localizedTerms": {
-        "zh-cn": "Intermediary Basin 蔓生遗迹 辉绿岩尖塔 铜矿床 尼克罗蕾丘陵 铜矿脉 金属农场 墓地 铅区 死腐水母 高原 浅滩 铜 铅",
-        "ru": "Intermediary Basin Заросшие руины Долеритовые шпили Месторождение меди Холмы Некролеи Медная жила Металлическая ферма Кладбище Свинцовая зона Некролея Плато Мелководье Медь Свинец"
+        "zh-cn": "Intermediary Basin 蔓生遗迹 辉绿岩尖塔 Collection Zone Great Jaw Farms Homestead Ruins 铜矿床 尼克罗蕾丘陵 Tar Trenches 铜矿脉 金属农场 巨颚贝 墓地 铅区 Tar Flats 死腐水母 高原 浅滩 铜 铅",
+        "ru": "Intermediary Basin Заросшие руины Долеритовые шпили Collection Zone Great Jaw Farms Homestead Ruins Месторождение меди Холмы Некролеи Tar Trenches Медная жила Металлическая ферма Устрица-живоглот Кладбище Свинцовая зона Tar Flats Некролея Плато Мелководье Медь Свинец"
       }
     },
     {
@@ -903,18 +903,18 @@
       }
     },
     {
-      "title": "Cradle Shootroot",
+      "title": "Cradle Rootstar",
       "type": "Item",
-      "href": "guide/items/cradle-shootroot.html",
-      "terms": "Cradle Shootroot Habitat Builder Lucifer Rotsac",
+      "href": "guide/items/cradle-rootstar.html",
+      "terms": "Cradle Rootstar Habitat Builder Lucifer Rotsac",
       "image": null,
       "localizedTitles": {
-        "zh-cn": "摇篮芽根",
-        "ru": "Бурильщик-колыбелька"
+        "zh-cn": "Cradle Rootstar",
+        "ru": "Cradle Rootstar"
       },
       "localizedTerms": {
-        "zh-cn": "摇篮芽根 栖息所建造器 海芒星",
-        "ru": "Бурильщик-колыбелька Строитель Гнилушка светоносная"
+        "zh-cn": "栖息所建造器 Cradle Rootstar 海芒星",
+        "ru": "Строитель Cradle Rootstar Гнилушка светоносная"
       }
     },
     {
@@ -1078,8 +1078,8 @@
         "ru": "EMT Tool"
       },
       "localizedTerms": {
-        "zh-cn": "高级接线盒 塑钢锭 装配台 接线盒 EMT Tool",
-        "ru": "Высокотехнологичный комплект проводов Слиток пластали Изготовитель Комплект проводов EMT Tool"
+        "zh-cn": "高级接线盒 塑钢锭 Hydraulic Bulb Tar Graphene 装配台 接线盒 EMT Tool",
+        "ru": "Высокотехнологичный комплект проводов Слиток пластали Hydraulic Bulb Tar Graphene Изготовитель Комплект проводов EMT Tool"
       }
     },
     {
@@ -1102,7 +1102,7 @@
       "type": "Item",
       "href": "guide/items/engine-efficiency.html",
       "terms": "Engine Efficiency Modification Station Titanium Ingot Glass System Chip Crafting",
-      "image": "https://wiki.subnautica.com/sn2/images/Engine_Efficiency.png?44af2",
+      "image": "https://wiki.subnautica.com/sn2/images/Engine_Efficiency.png?34223",
       "localizedTitles": {
         "zh-cn": "引擎效率",
         "ru": "Эффективность двигателя"
@@ -1326,15 +1326,15 @@
       "title": "Gold",
       "type": "Item",
       "href": "guide/items/gold.html",
-      "terms": "Gold Metal Farm Gold Gold Node, Gold Deposit * Graveyard * Graveyard Caves * Root Canyon * Thermal Vent Clusters",
+      "terms": "Gold Metal Farm Gold Gold Node, Gold Deposit * Graveyard * Karakorum Metal Farms * Root Canyon * Tar Flats * Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Gold.png?98ca9",
       "localizedTitles": {
         "zh-cn": "金",
         "ru": "Золото"
       },
       "localizedTerms": {
-        "zh-cn": "金矿床 根系峡谷 金属农场 金矿脉 墓地 金",
-        "ru": "Месторождение золота Корневой каньон Металлическая ферма Золотая жила Кладбище Золото"
+        "zh-cn": "喀喇昆仑金属农场 金矿床 Tar Trenches 根系峡谷 金属农场 金矿脉 墓地 Tar Flats 金",
+        "ru": "Металлические фермы Каракорума Месторождение золота Tar Trenches Корневой каньон Металлическая ферма Золотая жила Кладбище Tar Flats Золото"
       }
     },
     {
@@ -1363,8 +1363,8 @@
         "ru": "Слиток графена"
       },
       "localizedTerms": {
-        "zh-cn": "石墨烯锭 处理器 锂 铅",
-        "ru": "Слиток графена Переработчик Литий Свинец"
+        "zh-cn": "石墨烯锭 Tar Graphene 处理器 锂 铅",
+        "ru": "Слиток графена Tar Graphene Переработчик Литий Свинец"
       }
     },
     {
@@ -1701,15 +1701,15 @@
       "title": "Lead",
       "type": "Item",
       "href": "guide/items/lead.html",
-      "terms": "Lead Metal Farm Lead Lead Node, Lead Deposit * Lead Zone * Overgrown Ruins",
+      "terms": "Lead Metal Farm Lead Lead Node, Lead Deposit * Collection Zone * Lead Zone * Overgrown Ruins * Tar Flats * Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Lead.png?98ca9",
       "localizedTitles": {
         "zh-cn": "铅",
         "ru": "Свинец"
       },
       "localizedTerms": {
-        "zh-cn": "蔓生遗迹 铅矿床 金属农场 铅矿脉 铅区 铅",
-        "ru": "Заросшие руины Месторождение свинца Металлическая ферма Свинцовая жила Свинцовая зона Свинец"
+        "zh-cn": "蔓生遗迹 Collection Zone 铅矿床 Tar Trenches 金属农场 铅矿脉 铅区 Tar Flats 铅",
+        "ru": "Заросшие руины Collection Zone Месторождение свинца Tar Trenches Металлическая ферма Свинцовая жила Свинцовая зона Tar Flats Свинец"
       }
     },
     {
@@ -1723,8 +1723,8 @@
         "ru": "Leapfrog Pistons"
       },
       "localizedTerms": {
-        "zh-cn": "模改中心 Leapfrog Pistons 石墨烯锭",
-        "ru": "Модификационная станция Leapfrog Pistons Слиток графена"
+        "zh-cn": "模改中心 Leapfrog Pistons 石墨烯锭 Hydraulic Bulb",
+        "ru": "Модификационная станция Leapfrog Pistons Слиток графена Hydraulic Bulb"
       }
     },
     {
@@ -1746,15 +1746,15 @@
       "title": "Lithium",
       "type": "Item",
       "href": "guide/items/lithium.html",
-      "terms": "Lithium Metal Farm Lithium Lithium Deposit * Graveyard Caves * Great Jaw",
+      "terms": "Lithium Metal Farm Lithium Lithium Deposit * Dolerite Spires * Graveyard * Great Jaw Farms",
       "image": "https://wiki.subnautica.com/sn2/images/Lithium.png?abc9e",
       "localizedTitles": {
         "zh-cn": "锂",
         "ru": "Литий"
       },
       "localizedTerms": {
-        "zh-cn": "锂矿床 金属农场 巨颚贝 墓地 锂",
-        "ru": "Месторождение лития Металлическая ферма Устрица-живоглот Кладбище Литий"
+        "zh-cn": "锂矿床 辉绿岩尖塔 Great Jaw Farms 金属农场 巨颚贝 墓地 锂",
+        "ru": "Месторождение лития Долеритовые шпили Great Jaw Farms Металлическая ферма Устрица-живоглот Кладбище Литий"
       }
     },
     {
@@ -1873,8 +1873,8 @@
         "ru": "Molten Reactor"
       },
       "localizedTerms": {
-        "zh-cn": "栖息所建造器 石墨烯锭 Molten Reactor 铅",
-        "ru": "Строитель Слиток графена Molten Reactor Свинец"
+        "zh-cn": "Methane Clathrate 栖息所建造器 石墨烯锭 Molten Reactor Caustic Lye 铅",
+        "ru": "Methane Clathrate Строитель Слиток графена Molten Reactor Caustic Lye Свинец"
       }
     },
     {
@@ -2047,7 +2047,7 @@
       "type": "Item",
       "href": "guide/items/photovoltaic-charger.html",
       "terms": "Photovoltaic Charger Modification Station Copper Ingot Strong Acid Troilite Crafting",
-      "image": "https://wiki.subnautica.com/sn2/images/Photovoltaic_Charger.png?44af2",
+      "image": "https://wiki.subnautica.com/sn2/images/Photovoltaic_Charger.png?15d4c",
       "localizedTitles": {
         "zh-cn": "光伏充电器",
         "ru": "Солнечная батарея"
@@ -2293,8 +2293,8 @@
         "ru": "Radiothermal Generator"
       },
       "localizedTerms": {
-        "zh-cn": "Radiothermal Generator 栖息所建造器 钛 铜 无线电",
-        "ru": "Radiothermal Generator Строитель Титан Медь Радио"
+        "zh-cn": "Radiothermal Generator 栖息所建造器 Tar Graphene 钛 铜 无线电",
+        "ru": "Radiothermal Generator Строитель Tar Graphene Титан Медь Радио"
       }
     },
     {
@@ -2571,15 +2571,15 @@
       "title": "Salt",
       "type": "Item",
       "href": "guide/items/salt.html",
-      "terms": "Salt Metal Farm Salt Salt Node, Salt Deposit * Graveyard * Intermediary Basin * Overgrown Ruins * Root Canyon",
+      "terms": "Salt Metal Farm Salt Salt Node, Salt Deposit * Collection Zone * Graveyard * Intermediary Basin * Overgrown Ruins * Root Canyon * Tar Flats",
       "image": "https://wiki.subnautica.com/sn2/images/Salt.png?98ca9",
       "localizedTitles": {
         "zh-cn": "盐",
         "ru": "Соль"
       },
       "localizedTerms": {
-        "zh-cn": "Intermediary Basin 蔓生遗迹 盐矿床 根系峡谷 金属农场 盐矿脉 墓地 盐",
-        "ru": "Intermediary Basin Заросшие руины Месторождение соли Корневой каньон Металлическая ферма Соляная жила Кладбище Соль"
+        "zh-cn": "Intermediary Basin 蔓生遗迹 Collection Zone 盐矿床 根系峡谷 金属农场 盐矿脉 墓地 Tar Flats 盐",
+        "ru": "Intermediary Basin Заросшие руины Collection Zone Месторождение соли Корневой каньон Металлическая ферма Соляная жила Кладбище Tar Flats Соль"
       }
     },
     {
@@ -2691,15 +2691,15 @@
       "title": "Silver",
       "type": "Item",
       "href": "guide/items/silver.html",
-      "terms": "Silver Metal Farm Silver Silver Node, Silver Deposit * Plateaus * Necrolei Hills * Graveyard * Dolerite Spires * Silver Mines",
+      "terms": "Silver Metal Farm Silver Silver Node, Silver Deposit * Collection Zone * Dolerite Spires * Graveyard * Great Jaw Farms * Necrolei Hills * Plateaus * Root Canyon * Tar Flats * Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Silver.png?ece6e",
       "localizedTitles": {
         "zh-cn": "银",
         "ru": "Серебро"
       },
       "localizedTerms": {
-        "zh-cn": "辉绿岩尖塔 银矿床 尼克罗蕾丘陵 银矿脉 金属农场 墓地 死腐水母 高原 银",
-        "ru": "Долеритовые шпили Месторождение серебра Холмы Некролеи Серебряная жила Металлическая ферма Кладбище Некролея Плато Серебро"
+        "zh-cn": "辉绿岩尖塔 Collection Zone Great Jaw Farms 银矿床 尼克罗蕾丘陵 Tar Trenches 银矿脉 根系峡谷 金属农场 巨颚贝 墓地 Tar Flats 死腐水母 高原 银",
+        "ru": "Долеритовые шпили Collection Zone Great Jaw Farms Месторождение серебра Холмы Некролеи Tar Trenches Серебряная жила Корневой каньон Металлическая ферма Устрица-живоглот Кладбище Tar Flats Некролея Плато Серебро"
       }
     },
     {
@@ -2887,7 +2887,7 @@
       "type": "Item",
       "href": "guide/items/strike-armor.html",
       "terms": "Strike Armor Modification Station Enameled Glass Strontium Crafting",
-      "image": "https://wiki.subnautica.com/sn2/images/Strike_Armor.png?6eee9",
+      "image": "https://wiki.subnautica.com/sn2/images/Strike_Armor.png?1203a",
       "localizedTitles": {
         "zh-cn": "防冲击装甲",
         "ru": "Противоударная защита"
@@ -2946,15 +2946,15 @@
       "title": "Sulfur",
       "type": "Item",
       "href": "guide/items/sulfur.html",
-      "terms": "Sulfur Metal Farm Sulfur Sulfur Deposit Graveyard",
+      "terms": "Sulfur Metal Farm Sulfur Sulfur Deposit * Graveyard * Karakorum Metal Farms * Root Canyon * Tar Flats * Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Sulfur.png?5fe74",
       "localizedTitles": {
         "zh-cn": "硫",
         "ru": "Сера"
       },
       "localizedTerms": {
-        "zh-cn": "金属农场 墓地 硫",
-        "ru": "Металлическая ферма Кладбище Сера"
+        "zh-cn": "喀喇昆仑金属农场 Tar Trenches 根系峡谷 金属农场 墓地 Tar Flats 硫",
+        "ru": "Металлические фермы Каракорума Tar Trenches Корневой каньон Металлическая ферма Кладбище Tar Flats Сера"
       }
     },
     {
@@ -3007,7 +3007,7 @@
       "type": "Item",
       "href": "guide/items/tadpole-depth-module-mk-1.html",
       "terms": "Tadpole Depth Module Mk. 1 Modification Station Celestine Enameled Glass System Chip Crafting",
-      "image": "https://wiki.subnautica.com/sn2/images/Tadpole_Depth_Module_Mk._1.png?44af2",
+      "image": "https://wiki.subnautica.com/sn2/images/Tadpole_Depth_Module_Mk._1.png?530af",
       "localizedTitles": {
         "zh-cn": "蝌蚪号深潜模块1型",
         "ru": "Модуль глубины погружения «Головастика» – Мод. 1"
@@ -3021,15 +3021,15 @@
       "title": "Tadpole Depth Module Mk. 2",
       "type": "Item",
       "href": "guide/items/tadpole-depth-module-mk-2.html",
-      "terms": "Tadpole Depth Module Mk. 2 Modification Station Tadpole Depth Module Mk. 1 Troilite Tar Graphene Crafting",
+      "terms": "Tadpole Depth Module Mk. 2 Modification Station Troilite Tar Graphene Crafting",
       "image": "https://wiki.subnautica.com/sn2/images/Tadpole_Depth_Module_Mk._2.png?3f3f8",
       "localizedTitles": {
         "zh-cn": "蝌蚪号深潜模块2型",
         "ru": "Модуль глубины погружения «Головастика» – Мод. 2"
       },
       "localizedTerms": {
-        "zh-cn": "蝌蚪号深潜模块1型 蝌蚪号深潜模块2型 模改中心 磁黄铁矿 蝌蚪号",
-        "ru": "Модуль глубины погружения «Головастика» – Мод. 1 Модуль глубины погружения «Головастика» – Мод. 2 Модификационная станция Троилит «Головастик»"
+        "zh-cn": "蝌蚪号深潜模块2型 模改中心 Tar Graphene 磁黄铁矿 蝌蚪号",
+        "ru": "Модуль глубины погружения «Головастика» – Мод. 2 Модификационная станция Tar Graphene Троилит «Головастик»"
       }
     },
     {
@@ -3103,8 +3103,8 @@
         "ru": "Tadpole Seafrog Chassis"
       },
       "localizedTerms": {
-        "zh-cn": "Tadpole Seafrog Chassis 载具制造台 塑钢锭 石墨烯锭 装配台 蝌蚪号",
-        "ru": "Tadpole Seafrog Chassis Изготовитель транспорта Слиток пластали Слиток графена Изготовитель «Головастик»"
+        "zh-cn": "Tadpole Seafrog Chassis 载具制造台 塑钢锭 石墨烯锭 Hydraulic Bulb 装配台 蝌蚪号",
+        "ru": "Tadpole Seafrog Chassis Изготовитель транспорта Слиток пластали Слиток графена Hydraulic Bulb Изготовитель «Головастик»"
       }
     },
     {
@@ -3303,33 +3303,33 @@
       }
     },
     {
-      "title": "Trashcan",
+      "title": "Trash Can",
       "type": "Item",
-      "href": "guide/items/trashcan.html",
-      "terms": "Trashcan Habitat Builder Titanium",
+      "href": "guide/items/trash-can.html",
+      "terms": "Trash Can Habitat Builder Titanium",
       "image": null,
       "localizedTitles": {
-        "zh-cn": "垃圾桶",
-        "ru": "Урна"
+        "zh-cn": "Trash Can",
+        "ru": "Trash Can"
       },
       "localizedTerms": {
-        "zh-cn": "栖息所建造器 垃圾桶 钛",
-        "ru": "Строитель Урна Титан"
+        "zh-cn": "栖息所建造器 Trash Can 钛",
+        "ru": "Строитель Trash Can Титан"
       }
     },
     {
       "title": "Troilite",
       "type": "Item",
       "href": "guide/items/troilite.html",
-      "terms": "Troilite Metal Farm Troilite Mineralized Clinker Karakorum Metal Farms",
+      "terms": "Troilite Metal Farm Troilite Mineralized Clinker * Collection Zone * Great Jaw Farms * Homestead Ruins * Karakorum Metal Farms * Tar Flats",
       "image": "https://wiki.subnautica.com/sn2/images/Troilite.png?fbc02",
       "localizedTitles": {
         "zh-cn": "磁黄铁矿",
         "ru": "Троилит"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 矿化熟料 金属农场 磁黄铁矿",
-        "ru": "Металлические фермы Каракорума Минерализованный шлак Металлическая ферма Троилит"
+        "zh-cn": "喀喇昆仑金属农场 矿化熟料 Collection Zone Great Jaw Farms Homestead Ruins 金属农场 巨颚贝 Tar Flats 磁黄铁矿",
+        "ru": "Металлические фермы Каракорума Минерализованный шлак Collection Zone Great Jaw Farms Homestead Ruins Металлическая ферма Устрица-живоглот Tar Flats Троилит"
       }
     },
     {
@@ -3343,8 +3343,8 @@
         "ru": "Баллон сверхвысокой ёмкости"
       },
       "localizedTerms": {
-        "zh-cn": "超大容量氧气瓶 大容量氧气瓶 装配台",
-        "ru": "Баллон сверхвысокой ёмкости Кислородный баллон высокой ёмкости Изготовитель"
+        "zh-cn": "超大容量氧气瓶 大容量氧气瓶 Tar Graphene 装配台",
+        "ru": "Баллон сверхвысокой ёмкости Кислородный баллон высокой ёмкости Tar Graphene Изготовитель"
       }
     },
     {
@@ -3621,37 +3621,37 @@
       "title": "Atacamite",
       "type": "Resource",
       "href": "guide/resources/atacamite.html",
-      "terms": "Atacamite Atacamite Deposit Raw Materials Karakorum Metal Farms Karakorum Power Plant",
+      "terms": "Atacamite Atacamite Deposit Raw Materials Great Jaw Farms Homestead Ruins Karakorum Metal Farms Root Canyon",
       "image": "https://wiki.subnautica.com/sn2/images/Atacamite.png?fbc02",
       "localizedTitles": {
         "zh-cn": "氯铜矿",
         "ru": "Атакамит"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 喀喇昆仑发电站 氯铜矿矿床 金属农场 氯铜矿",
-        "ru": "Металлические фермы Каракорума Электростанция Каракорума Месторождение атакамита Металлическая ферма Атакамит"
+        "zh-cn": "喀喇昆仑金属农场 氯铜矿矿床 Great Jaw Farms Homestead Ruins 根系峡谷 金属农场 巨颚贝 氯铜矿",
+        "ru": "Металлические фермы Каракорума Месторождение атакамита Great Jaw Farms Homestead Ruins Корневой каньон Металлическая ферма Устрица-живоглот Атакамит"
       }
     },
     {
       "title": "Axum Bacterial Culture",
       "type": "Resource",
       "href": "guide/resources/axum-bacterial-culture.html",
-      "terms": "Axum Bacterial Culture Harvesting Raw Materials Karakorum Metal Farms",
+      "terms": "Axum Bacterial Culture Harvesting Raw Materials Collection Zone Karakorum Metal Farms",
       "image": "https://wiki.subnautica.com/sn2/images/Axum_Bacterial_Culture.png?5fe74",
       "localizedTitles": {
         "zh-cn": "阿克苏姆细菌培养物",
         "ru": "Бактериальная культура аксумов"
       },
       "localizedTerms": {
-        "zh-cn": "阿克苏姆细菌培养物 喀喇昆仑金属农场 金属农场",
-        "ru": "Бактериальная культура аксумов Металлические фермы Каракорума Металлическая ферма"
+        "zh-cn": "阿克苏姆细菌培养物 喀喇昆仑金属农场 Collection Zone 金属农场",
+        "ru": "Бактериальная культура аксумов Металлические фермы Каракорума Collection Zone Металлическая ферма"
       }
     },
     {
       "title": "Axum Ingot",
       "type": "Resource",
       "href": "guide/resources/axum-ingot.html",
-      "terms": "Axum Ingot Crafting Ingots",
+      "terms": "Axum Ingot Crafting Processed Materials",
       "image": "https://wiki.subnautica.com/sn2/images/Axum_Ingot.png?ca1c6",
       "localizedTitles": {
         "zh-cn": "阿克苏姆锭",
@@ -3681,15 +3681,15 @@
       "title": "Blackthorn",
       "type": "Creature",
       "href": "guide/creatures/blackthorn.html",
-      "terms": "Blackthorn Passive Mobile Foragers Monopter astrapakantha \"one-finned lightning-thorn\" Karakorum Metal Farms",
+      "terms": "Blackthorn Passive Mobile Foragers Monopter astrapakantha \"one-finned lightning-thorn\" Great Jaw Farms Karakorum Metal Farms Tar Flats Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Blackthorn_render.png/720px-Blackthorn_render.png?67e55",
       "localizedTitles": {
         "zh-cn": "黑刺鱼",
         "ru": "Черношип"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 金属农场 黑刺鱼",
-        "ru": "Металлические фермы Каракорума Металлическая ферма Черношип"
+        "zh-cn": "喀喇昆仑金属农场 Great Jaw Farms Tar Trenches 金属农场 黑刺鱼 巨颚贝 Tar Flats",
+        "ru": "Металлические фермы Каракорума Great Jaw Farms Tar Trenches Металлическая ферма Черношип Устрица-живоглот Tar Flats"
       }
     },
     {
@@ -3723,33 +3723,48 @@
       }
     },
     {
+      "title": "Caustic Lye",
+      "type": "Resource",
+      "href": "guide/resources/caustic-lye.html",
+      "terms": "Caustic Lye Raw Materials",
+      "image": "https://wiki.subnautica.com/sn2/images/Caustic_Lye.png?4b693",
+      "localizedTitles": {
+        "zh-cn": "Caustic Lye",
+        "ru": "Caustic Lye"
+      },
+      "localizedTerms": {
+        "zh-cn": "Caustic Lye",
+        "ru": "Caustic Lye"
+      }
+    },
+    {
       "title": "Celestine",
       "type": "Resource",
       "href": "guide/resources/celestine.html",
-      "terms": "Celestine Celestine Deposit Raw Materials Intermediary Basin Needler Nest Karakorum Power Plant Root Canyon Karakorum Metal Farms",
+      "terms": "Celestine Celestine Deposit Raw Materials Intermediary Basin Karakorum Metal Farms Overgrown Ruins Root Canyon Tar Flats",
       "image": "https://wiki.subnautica.com/sn2/images/Celestine.png?fbc02",
       "localizedTitles": {
         "zh-cn": "天青石",
         "ru": "Целестин"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 喀喇昆仑发电站 Intermediary Basin 天青石矿床 根系峡谷 金属农场 天青石",
-        "ru": "Металлические фермы Каракорума Электростанция Каракорума Intermediary Basin Месторождение целестина Корневой каньон Металлическая ферма Целестин"
+        "zh-cn": "喀喇昆仑金属农场 Intermediary Basin 天青石矿床 蔓生遗迹 根系峡谷 金属农场 天青石 Tar Flats",
+        "ru": "Металлические фермы Каракорума Intermediary Basin Месторождение целестина Заросшие руины Корневой каньон Металлическая ферма Целестин Tar Flats"
       }
     },
     {
       "title": "Cerathecan",
       "type": "Creature",
       "href": "guide/creatures/cerathecan.html",
-      "terms": "Cerathecan Passive Mobile Predators Exile cerathecan ”the horn-cupped exile” Overgrown Ruins",
+      "terms": "Cerathecan Passive Mobile Predators Exile cerathecan ”the horn-cupped exile” Overgrown Ruins Root Canyon",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Cerathecan_render.png/720px-Cerathecan_render.png?5109d",
       "localizedTitles": {
         "zh-cn": "角壳贝",
         "ru": "Футлярник"
       },
       "localizedTerms": {
-        "zh-cn": "蔓生遗迹 角壳贝",
-        "ru": "Заросшие руины Футлярник"
+        "zh-cn": "蔓生遗迹 根系峡谷 角壳贝",
+        "ru": "Заросшие руины Корневой каньон Футлярник"
       }
     },
     {
@@ -3801,22 +3816,22 @@
       "title": "Copper",
       "type": "Resource",
       "href": "guide/resources/copper.html",
-      "terms": "Copper Copper Node, Copper Deposit Raw Materials Shallows Dolerite Spires Plateaus Graveyard Necrolei Hills Lead Zone Intermediary Basin Overgrown Ruins Needler Nest",
+      "terms": "Copper Copper Node, Copper Deposit Raw Materials Collection Zone Dolerite Spires Graveyard Great Jaw Farms Homestead Ruins Intermediary Basin Lead Zone Necrolei Hills Overgrown Ruins Plateaus Shallows Tar Flats Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Copper.png?98ca9",
       "localizedTitles": {
         "zh-cn": "铜",
         "ru": "Медь"
       },
       "localizedTerms": {
-        "zh-cn": "Intermediary Basin 蔓生遗迹 辉绿岩尖塔 铜矿床 尼克罗蕾丘陵 铜矿脉 墓地 铅区 死腐水母 高原 浅滩 铜 铅",
-        "ru": "Intermediary Basin Заросшие руины Долеритовые шпили Месторождение меди Холмы Некролеи Медная жила Кладбище Свинцовая зона Некролея Плато Мелководье Медь Свинец"
+        "zh-cn": "Intermediary Basin 蔓生遗迹 辉绿岩尖塔 Collection Zone Great Jaw Farms Homestead Ruins 铜矿床 尼克罗蕾丘陵 Tar Trenches 铜矿脉 巨颚贝 墓地 铅区 Tar Flats 死腐水母 高原 浅滩 铜 铅",
+        "ru": "Intermediary Basin Заросшие руины Долеритовые шпили Collection Zone Great Jaw Farms Homestead Ruins Месторождение меди Холмы Некролеи Tar Trenches Медная жила Устрица-живоглот Кладбище Свинцовая зона Tar Flats Некролея Плато Мелководье Медь Свинец"
       }
     },
     {
       "title": "Copper Ingot",
       "type": "Resource",
       "href": "guide/resources/copper-ingot.html",
-      "terms": "Copper Ingot Crafting Ingots",
+      "terms": "Copper Ingot Crafting Processed Materials",
       "image": "https://wiki.subnautica.com/sn2/images/Copper_Ingot.png?08d62",
       "localizedTitles": {
         "zh-cn": "铜锭",
@@ -3981,7 +3996,7 @@
       "title": "Germanium Ingot",
       "type": "Resource",
       "href": "guide/resources/germanium-ingot.html",
-      "terms": "Germanium Ingot Processor Ingots",
+      "terms": "Germanium Ingot Processor Processed Materials",
       "image": "https://wiki.subnautica.com/sn2/images/Germanium_Ingot.png?0af84",
       "localizedTitles": {
         "zh-cn": "锗锭",
@@ -4011,22 +4026,22 @@
       "title": "Gold",
       "type": "Resource",
       "href": "guide/resources/gold.html",
-      "terms": "Gold Gold Node, Gold Deposit Raw Materials Graveyard Graveyard Caves Root Canyon Thermal Vent Clusters",
+      "terms": "Gold Gold Node, Gold Deposit Raw Materials Graveyard Karakorum Metal Farms Root Canyon Tar Flats Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Gold.png?98ca9",
       "localizedTitles": {
         "zh-cn": "金",
         "ru": "Золото"
       },
       "localizedTerms": {
-        "zh-cn": "金矿床 根系峡谷 金矿脉 墓地 金",
-        "ru": "Месторождение золота Корневой каньон Золотая жила Кладбище Золото"
+        "zh-cn": "喀喇昆仑金属农场 金矿床 Tar Trenches 根系峡谷 金属农场 金矿脉 墓地 Tar Flats 金",
+        "ru": "Металлические фермы Каракорума Месторождение золота Tar Trenches Корневой каньон Металлическая ферма Золотая жила Кладбище Tar Flats Золото"
       }
     },
     {
       "title": "Gold Ingot",
       "type": "Resource",
       "href": "guide/resources/gold-ingot.html",
-      "terms": "Gold Ingot Crafting Ingots",
+      "terms": "Gold Ingot Crafting Processed Materials",
       "image": "https://wiki.subnautica.com/sn2/images/Gold_Ingot.png?08e9d",
       "localizedTitles": {
         "zh-cn": "金锭",
@@ -4035,6 +4050,21 @@
       "localizedTerms": {
         "zh-cn": "金锭 金",
         "ru": "Золотой слиток Золото"
+      }
+    },
+    {
+      "title": "Graphene Ingot",
+      "type": "Resource",
+      "href": "guide/resources/graphene-ingot.html",
+      "terms": "Graphene Ingot Processed Materials",
+      "image": "https://wiki.subnautica.com/sn2/images/Graphene_Ingot.png?d821b",
+      "localizedTitles": {
+        "zh-cn": "石墨烯锭",
+        "ru": "Слиток графена"
+      },
+      "localizedTerms": {
+        "zh-cn": "石墨烯锭",
+        "ru": "Слиток графена"
       }
     },
     {
@@ -4086,7 +4116,7 @@
       "title": "Halfmoon",
       "type": "Creature",
       "href": "guide/creatures/halfmoon.html",
-      "terms": "Halfmoon Passive Mobile Foragers Moliform luna “Mola-shaped moon” Shallows Graveyard Necrolei Hills Root Canyon",
+      "terms": "Halfmoon Passive Mobile Foragers Moliform semiluna “Mola-shaped moon” Shallows Graveyard Necrolei Hills Root Canyon",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Halfmoon_render.png/720px-Halfmoon_render.png?e7230",
       "localizedTitles": {
         "zh-cn": "半月鱼",
@@ -4161,15 +4191,15 @@
       "title": "Hoverthorn",
       "type": "Creature",
       "href": "guide/creatures/hoverthorn.html",
-      "terms": "Hoverthorn Passive Mobile Foragers Monopter astrapakantha \"one-finned lightning-thorn\" Karakorum Metal Farms Overgrown Ruins Root Canyon",
+      "terms": "Hoverthorn Passive Mobile Foragers Monopter astrapakantha \"one-finned lightning-thorn\" Great Jaw Farms Karakorum Metal Farms Overgrown Ruins Root Canyon",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Hoverthorn_render.png/720px-Hoverthorn_render.png?b48bb",
       "localizedTitles": {
         "zh-cn": "悬浮刺鱼",
         "ru": "Иглохвост"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 蔓生遗迹 根系峡谷 悬浮刺鱼 金属农场",
-        "ru": "Металлические фермы Каракорума Заросшие руины Корневой каньон Иглохвост Металлическая ферма"
+        "zh-cn": "喀喇昆仑金属农场 蔓生遗迹 Great Jaw Farms 根系峡谷 悬浮刺鱼 金属农场 巨颚贝",
+        "ru": "Металлические фермы Каракорума Заросшие руины Great Jaw Farms Корневой каньон Иглохвост Металлическая ферма Устрица-живоглот"
       }
     },
     {
@@ -4188,33 +4218,63 @@
       }
     },
     {
+      "title": "Hydraulic Bulb",
+      "type": "Resource",
+      "href": "guide/resources/hydraulic-bulb.html",
+      "terms": "Hydraulic Bulb Raw Materials",
+      "image": "https://wiki.subnautica.com/sn2/images/Hydraulic_Bulb.png?45c37",
+      "localizedTitles": {
+        "zh-cn": "Hydraulic Bulb",
+        "ru": "Hydraulic Bulb"
+      },
+      "localizedTerms": {
+        "zh-cn": "Hydraulic Bulb",
+        "ru": "Hydraulic Bulb"
+      }
+    },
+    {
       "title": "Intermediary Basin",
       "type": "Biome",
       "href": "guide/biomes/intermediary-basin.html",
-      "terms": "Intermediary Basin 0-360m",
+      "terms": "Intermediary Basin 0-360m Corroded Dive Elevator Shattered Dam",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Intermediary_Basin.png/720px-Intermediary_Basin.png?6acb8",
       "localizedTitles": {
         "zh-cn": "Intermediary Basin",
         "ru": "Intermediary Basin"
       },
       "localizedTerms": {
-        "zh-cn": "Intermediary Basin",
-        "ru": "Intermediary Basin"
+        "zh-cn": "Intermediary Basin 潜水电梯",
+        "ru": "Intermediary Basin Погружной подъемник"
       }
     },
     {
       "title": "Jelly Ring",
       "type": "Creature",
       "href": "guide/creatures/jelly-ring.html",
-      "terms": "Jelly Ring Passive Mobile Foragers Thermodont sufganiyah “heat eating jelly donut” Graveyard Root Canyon",
+      "terms": "Jelly Ring Passive Mobile Foragers Thermodont sufganiyah “heat eating jelly donut” Graveyard Root Canyon Tar Flats Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Jelly_Ring_render.png/720px-Jelly_Ring_render.png?23478",
       "localizedTitles": {
         "zh-cn": "水母圈",
         "ru": "Медуза-кольцо"
       },
       "localizedTerms": {
-        "zh-cn": "根系峡谷 水母圈 墓地",
-        "ru": "Корневой каньон Медуза-кольцо Кладбище"
+        "zh-cn": "Tar Trenches 根系峡谷 水母圈 墓地 Tar Flats",
+        "ru": "Tar Trenches Корневой каньон Медуза-кольцо Кладбище Tar Flats"
+      }
+    },
+    {
+      "title": "Jellyfish B",
+      "type": "Creature",
+      "href": "guide/creatures/jellyfish-b.html",
+      "terms": "Jellyfish B Mobile Foragers Great Jaw Farms Homestead Ruins Tar Flats",
+      "image": "https://wiki.subnautica.com/sn2/images/thumb/Jellyfish_B_render.png/720px-Jellyfish_B_render.png?7044b",
+      "localizedTitles": {
+        "zh-cn": "Jellyfish B",
+        "ru": "Jellyfish B"
+      },
+      "localizedTerms": {
+        "zh-cn": "Great Jaw Farms Homestead Ruins Jellyfish B 巨颚贝 Tar Flats",
+        "ru": "Great Jaw Farms Homestead Ruins Jellyfish B Устрица-живоглот Tar Flats"
       }
     },
     {
@@ -4251,15 +4311,15 @@
       "title": "Lead",
       "type": "Resource",
       "href": "guide/resources/lead.html",
-      "terms": "Lead Lead Node, Lead Deposit Raw Materials Lead Zone Overgrown Ruins",
+      "terms": "Lead Lead Node, Lead Deposit Raw Materials Collection Zone Lead Zone Overgrown Ruins Tar Flats Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Lead.png?98ca9",
       "localizedTitles": {
         "zh-cn": "铅",
         "ru": "Свинец"
       },
       "localizedTerms": {
-        "zh-cn": "蔓生遗迹 铅矿床 铅矿脉 铅区 铅",
-        "ru": "Заросшие руины Месторождение свинца Свинцовая жила Свинцовая зона Свинец"
+        "zh-cn": "蔓生遗迹 Collection Zone 铅矿床 Tar Trenches 铅矿脉 铅区 Tar Flats 铅",
+        "ru": "Заросшие руины Collection Zone Месторождение свинца Tar Trenches Свинцовая жила Свинцовая зона Tar Flats Свинец"
       }
     },
     {
@@ -4281,30 +4341,30 @@
       "title": "Lithium",
       "type": "Resource",
       "href": "guide/resources/lithium.html",
-      "terms": "Lithium Lithium Deposit Raw Materials Graveyard Caves Great Jaw",
+      "terms": "Lithium Lithium Deposit Raw Materials Dolerite Spires Graveyard Great Jaw Farms",
       "image": "https://wiki.subnautica.com/sn2/images/Lithium.png?abc9e",
       "localizedTitles": {
         "zh-cn": "锂",
         "ru": "Литий"
       },
       "localizedTerms": {
-        "zh-cn": "锂矿床 巨颚贝 墓地 锂",
-        "ru": "Месторождение лития Устрица-живоглот Кладбище Литий"
+        "zh-cn": "锂矿床 辉绿岩尖塔 Great Jaw Farms 巨颚贝 墓地 锂",
+        "ru": "Месторождение лития Долеритовые шпили Great Jaw Farms Устрица-живоглот Кладбище Литий"
       }
     },
     {
       "title": "Marrowbreach",
       "type": "Creature",
       "href": "guide/creatures/marrowbreach.html",
-      "terms": "Marrowbreach Aggressive Mobile Predators Mango marrowbreach \"Marrowbreach shark\" Shallows Plateaus Graveyard",
+      "terms": "Marrowbreach Aggressive Mobile Predators Mango marrowbreach \"Marrowbreach shark\" Graveyard Plateaus Shallows Tar Flats",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Marrowbreach_render.png/720px-Marrowbreach_render.png?aa2ce",
       "localizedTitles": {
         "zh-cn": "拆骨鲨",
         "ru": "Костолом"
       },
       "localizedTerms": {
-        "zh-cn": "拆骨鲨 墓地 高原 浅滩",
-        "ru": "Костолом Кладбище Плато Мелководье"
+        "zh-cn": "拆骨鲨 墓地 Tar Flats 高原 浅滩",
+        "ru": "Костолом Кладбище Tar Flats Плато Мелководье"
       }
     },
     {
@@ -4320,6 +4380,21 @@
       "localizedTerms": {
         "zh-cn": "医疗凝胶囊 酸液囊巢虫",
         "ru": "Мешок медицинского геля Рейон кислотогенный"
+      }
+    },
+    {
+      "title": "Methane Clathrate",
+      "type": "Resource",
+      "href": "guide/resources/methane-clathrate.html",
+      "terms": "Methane Clathrate Raw Materials",
+      "image": "https://wiki.subnautica.com/sn2/images/Methane_Clathrate.png?176b5",
+      "localizedTitles": {
+        "zh-cn": "Methane Clathrate",
+        "ru": "Methane Clathrate"
+      },
+      "localizedTerms": {
+        "zh-cn": "Methane Clathrate",
+        "ru": "Methane Clathrate"
       }
     },
     {
@@ -4446,7 +4521,7 @@
       "title": "Plasteel Ingot",
       "type": "Resource",
       "href": "guide/resources/plasteel-ingot.html",
-      "terms": "Plasteel Ingot Crafting Ingots",
+      "terms": "Plasteel Ingot Crafting Processed Materials",
       "image": "https://wiki.subnautica.com/sn2/images/Plasteel_Ingot.png?f63e8",
       "localizedTitles": {
         "zh-cn": "塑钢锭",
@@ -4476,15 +4551,15 @@
       "title": "Pneuma",
       "type": "Creature",
       "href": "guide/creatures/pneuma.html",
-      "terms": "Pneuma Passive Mobile Foragers Pneuma pneuma “Wind wind” Overgrown Ruins",
+      "terms": "Pneuma Passive Mobile Foragers Pneuma pneuma “Wind wind” Overgrown Ruins Root Canyon",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Pneuma_render.png/720px-Pneuma_render.png?60bb8",
       "localizedTitles": {
         "zh-cn": "泡泡鱼",
         "ru": "Пневма"
       },
       "localizedTerms": {
-        "zh-cn": "蔓生遗迹 泡泡鱼",
-        "ru": "Заросшие руины Пневма"
+        "zh-cn": "蔓生遗迹 根系峡谷 泡泡鱼",
+        "ru": "Заросшие руины Корневой каньон Пневма"
       }
     },
     {
@@ -4503,10 +4578,40 @@
       }
     },
     {
+      "title": "Raythorn",
+      "type": "Creature",
+      "href": "guide/creatures/raythorn.html",
+      "terms": "Raythorn Passive Mobile Foragers Necrolei Hills Tar Flats",
+      "image": "https://wiki.subnautica.com/sn2/images/thumb/Raythorn_Necrolei_render.png/720px-Raythorn_Necrolei_render.png?31088",
+      "localizedTitles": {
+        "zh-cn": "Raythorn",
+        "ru": "Raythorn"
+      },
+      "localizedTerms": {
+        "zh-cn": "尼克罗蕾丘陵 Tar Flats 死腐水母 Raythorn",
+        "ru": "Холмы Некролеи Tar Flats Некролея Raythorn"
+      }
+    },
+    {
+      "title": "Rift Jelly",
+      "type": "Creature",
+      "href": "guide/creatures/rift-jelly.html",
+      "terms": "Rift Jelly Mobile Foragers Great Jaw Farms Tar Trenches",
+      "image": "https://wiki.subnautica.com/sn2/images/thumb/Rift_Jelly_render.png/720px-Rift_Jelly_render.png?5fdab",
+      "localizedTitles": {
+        "zh-cn": "Rift Jelly",
+        "ru": "Rift Jelly"
+      },
+      "localizedTerms": {
+        "zh-cn": "Great Jaw Farms Tar Trenches Rift Jelly 巨颚贝",
+        "ru": "Great Jaw Farms Tar Trenches Rift Jelly Устрица-живоглот"
+      }
+    },
+    {
       "title": "Ringbearer Krill",
       "type": "Creature",
       "href": "guide/creatures/ringbearer-krill.html",
-      "terms": "Ringbearer Krill Krill krikophore \"ringbearer krill\"",
+      "terms": "Ringbearer Krill Tektonokaris krikophore \"ringbearing builder shrimp\"",
       "image": null,
       "localizedTitles": {
         "zh-cn": "承环磷虾",
@@ -4536,15 +4641,15 @@
       "title": "Salt",
       "type": "Resource",
       "href": "guide/resources/salt.html",
-      "terms": "Salt Salt Node, Salt Deposit Raw Materials Graveyard Intermediary Basin Overgrown Ruins Root Canyon",
+      "terms": "Salt Salt Node, Salt Deposit Raw Materials Collection Zone Graveyard Intermediary Basin Overgrown Ruins Root Canyon Tar Flats",
       "image": "https://wiki.subnautica.com/sn2/images/Salt.png?98ca9",
       "localizedTitles": {
         "zh-cn": "盐",
         "ru": "Соль"
       },
       "localizedTerms": {
-        "zh-cn": "Intermediary Basin 蔓生遗迹 盐矿床 根系峡谷 盐矿脉 墓地 盐",
-        "ru": "Intermediary Basin Заросшие руины Месторождение соли Корневой каньон Соляная жила Кладбище Соль"
+        "zh-cn": "Intermediary Basin 蔓生遗迹 Collection Zone 盐矿床 根系峡谷 盐矿脉 墓地 Tar Flats 盐",
+        "ru": "Intermediary Basin Заросшие руины Collection Zone Месторождение соли Корневой каньон Соляная жила Кладбище Tar Flats Соль"
       }
     },
     {
@@ -4560,6 +4665,21 @@
       "localizedTerms": {
         "zh-cn": "蔓生遗迹 尼克罗蕾丘陵 潜沙矛 死腐水母 高原 浅滩",
         "ru": "Заросшие руины Холмы Некролеи Копейник Некролея Плато Мелководье"
+      }
+    },
+    {
+      "title": "Sea Olive",
+      "type": "Creature",
+      "href": "guide/creatures/sea-olive.html",
+      "terms": "Sea Olive Passive Mobile Foragers Great Jaw Farms Tar Trenches",
+      "image": "https://wiki.subnautica.com/sn2/images/thumb/Sea_olive_render.png/720px-Sea_olive_render.png?a0e71",
+      "localizedTitles": {
+        "zh-cn": "Sea Olive",
+        "ru": "Sea Olive"
+      },
+      "localizedTerms": {
+        "zh-cn": "Great Jaw Farms Tar Trenches 巨颚贝 Sea Olive",
+        "ru": "Great Jaw Farms Tar Trenches Устрица-живоглот Sea Olive"
       }
     },
     {
@@ -4611,22 +4731,22 @@
       "title": "Silver",
       "type": "Resource",
       "href": "guide/resources/silver.html",
-      "terms": "Silver Silver Node, Silver Deposit Raw Materials Plateaus Necrolei Hills Graveyard Dolerite Spires Silver Mines",
+      "terms": "Silver Silver Node, Silver Deposit Raw Materials Collection Zone Dolerite Spires Graveyard Great Jaw Farms Necrolei Hills Plateaus Root Canyon Tar Flats Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Silver.png?ece6e",
       "localizedTitles": {
         "zh-cn": "银",
         "ru": "Серебро"
       },
       "localizedTerms": {
-        "zh-cn": "辉绿岩尖塔 银矿床 尼克罗蕾丘陵 银矿脉 墓地 死腐水母 高原 银",
-        "ru": "Долеритовые шпили Месторождение серебра Холмы Некролеи Серебряная жила Кладбище Некролея Плато Серебро"
+        "zh-cn": "辉绿岩尖塔 Collection Zone Great Jaw Farms 银矿床 尼克罗蕾丘陵 Tar Trenches 银矿脉 根系峡谷 巨颚贝 墓地 Tar Flats 死腐水母 高原 银",
+        "ru": "Долеритовые шпили Collection Zone Great Jaw Farms Месторождение серебра Холмы Некролеи Tar Trenches Серебряная жила Корневой каньон Устрица-живоглот Кладбище Tar Flats Некролея Плато Серебро"
       }
     },
     {
       "title": "Silver Ingot",
       "type": "Resource",
       "href": "guide/resources/silver-ingot.html",
-      "terms": "Silver Ingot Crafting Ingots",
+      "terms": "Silver Ingot Crafting Processed Materials",
       "image": "https://wiki.subnautica.com/sn2/images/Silver_Ingot.png?ad3b0",
       "localizedTitles": {
         "zh-cn": "银锭",
@@ -4635,6 +4755,21 @@
       "localizedTerms": {
         "zh-cn": "银锭 银",
         "ru": "Серебряный слиток Серебро"
+      }
+    },
+    {
+      "title": "Snorkelback",
+      "type": "Creature",
+      "href": "guide/creatures/snorkelback.html",
+      "terms": "Snorkelback Passive Mobile Foragers Overgrown Ruins",
+      "image": "https://wiki.subnautica.com/sn2/images/thumb/Snorkelback_render.png/720px-Snorkelback_render.png?c3125",
+      "localizedTitles": {
+        "zh-cn": "Snorkelback",
+        "ru": "Snorkelback"
+      },
+      "localizedTerms": {
+        "zh-cn": "蔓生遗迹 Snorkelback",
+        "ru": "Заросшие руины Snorkelback"
       }
     },
     {
@@ -4671,7 +4806,7 @@
       "title": "Strontium",
       "type": "Resource",
       "href": "guide/resources/strontium.html",
-      "terms": "Strontium Crafting Ingots",
+      "terms": "Strontium Crafting Processed Materials",
       "image": "https://wiki.subnautica.com/sn2/images/Strontium.png?72432",
       "localizedTitles": {
         "zh-cn": "锶",
@@ -4686,30 +4821,30 @@
       "title": "Sulfur",
       "type": "Resource",
       "href": "guide/resources/sulfur.html",
-      "terms": "Sulfur Sulfur Deposit Raw Materials Graveyard",
+      "terms": "Sulfur Sulfur Deposit Raw Materials Graveyard Karakorum Metal Farms Root Canyon Tar Flats Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/Sulfur.png?5fe74",
       "localizedTitles": {
         "zh-cn": "硫",
         "ru": "Сера"
       },
       "localizedTerms": {
-        "zh-cn": "墓地 硫",
-        "ru": "Кладбище Сера"
+        "zh-cn": "喀喇昆仑金属农场 Tar Trenches 根系峡谷 金属农场 墓地 Tar Flats 硫",
+        "ru": "Металлические фермы Каракорума Tar Trenches Корневой каньон Металлическая ферма Кладбище Tar Flats Сера"
       }
     },
     {
       "title": "Surge Jelly",
       "type": "Creature",
       "href": "guide/creatures/surge-jelly.html",
-      "terms": "Surge Jelly Defensive Mobile Foragers Staurobrachia capacitor “Pole-arms capacitor” Dolerite Spires",
+      "terms": "Surge Jelly Defensive Mobile Foragers Staurobrachia capacitor “Pole-arms capacitor” Dolerite Spires Root Canyon",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Surge_Jelly_render.png/720px-Surge_Jelly_render.png?84a16",
       "localizedTitles": {
         "zh-cn": "放电水母",
         "ru": "Медуза-шокер"
       },
       "localizedTerms": {
-        "zh-cn": "辉绿岩尖塔 放电水母",
-        "ru": "Долеритовые шпили Медуза-шокер"
+        "zh-cn": "辉绿岩尖塔 放电水母 根系峡谷",
+        "ru": "Долеритовые шпили Медуза-шокер Корневой каньон"
       }
     },
     {
@@ -4758,6 +4893,36 @@
       }
     },
     {
+      "title": "Tar Crab",
+      "type": "Creature",
+      "href": "guide/creatures/tar-crab.html",
+      "terms": "Tar Crab Passive Mobile Foragers Ostrakonskelos anaktoraphore \"Hard-Legged Palace-Bearer\" Great Jaw Farms Tar Flats",
+      "image": "https://wiki.subnautica.com/sn2/images/thumb/Tar_Crab_render.png/720px-Tar_Crab_render.png?451a0",
+      "localizedTitles": {
+        "zh-cn": "Tar Crab",
+        "ru": "Tar Crab"
+      },
+      "localizedTerms": {
+        "zh-cn": "Great Jaw Farms 巨颚贝 Tar Flats Tar Crab",
+        "ru": "Great Jaw Farms Устрица-живоглот Tar Flats Tar Crab"
+      }
+    },
+    {
+      "title": "Tar Eel",
+      "type": "Creature",
+      "href": "guide/creatures/tar-eel.html",
+      "terms": "Tar Eel Aggressive Mobile Predators Collection Zone Great Jaw Farms Tar Flats Tar Trenches",
+      "image": "https://wiki.subnautica.com/sn2/images/thumb/Tar_Eel_render.png/720px-Tar_Eel_render.png?49d01",
+      "localizedTitles": {
+        "zh-cn": "焦油鳗",
+        "ru": "Смоляной угорь"
+      },
+      "localizedTerms": {
+        "zh-cn": "Collection Zone Great Jaw Farms Tar Trenches 巨颚贝 Tar Flats 焦油鳗",
+        "ru": "Collection Zone Great Jaw Farms Tar Trenches Устрица-живоглот Tar Flats Смоляной угорь"
+      }
+    },
+    {
       "title": "Tar Flats",
       "type": "Biome",
       "href": "guide/biomes/tar-flats.html",
@@ -4770,6 +4935,21 @@
       "localizedTerms": {
         "zh-cn": "Tar Flats 三叉戟",
         "ru": "Tar Flats Трезубец"
+      }
+    },
+    {
+      "title": "Tar Graphene",
+      "type": "Resource",
+      "href": "guide/resources/tar-graphene.html",
+      "terms": "Tar Graphene Tar Graphene Deposit Raw Materials Collection Zone Great Jaw Farms Homestead Ruins Tar Flats Tar Trenches",
+      "image": "https://wiki.subnautica.com/sn2/images/Tar_Graphene.png?b8b2d",
+      "localizedTitles": {
+        "zh-cn": "Tar Graphene",
+        "ru": "Tar Graphene"
+      },
+      "localizedTerms": {
+        "zh-cn": "Collection Zone Great Jaw Farms Homestead Ruins Tar Graphene Tar Trenches 巨颚贝 Tar Flats",
+        "ru": "Collection Zone Great Jaw Farms Homestead Ruins Tar Graphene Tar Trenches Устрица-живоглот Tar Flats"
       }
     },
     {
@@ -4806,7 +4986,7 @@
       "title": "Titanium Ingot",
       "type": "Resource",
       "href": "guide/resources/titanium-ingot.html",
-      "terms": "Titanium Ingot Crafting Ingots",
+      "terms": "Titanium Ingot Crafting Processed Materials",
       "image": "https://wiki.subnautica.com/sn2/images/Titanium_Ingot.png?c5e0e",
       "localizedTitles": {
         "zh-cn": "钛锭",
@@ -4818,33 +4998,48 @@
       }
     },
     {
+      "title": "Trench Lantern",
+      "type": "Creature",
+      "href": "guide/creatures/trench-lantern.html",
+      "terms": "Trench Lantern Passive Mobile Foragers Great Jaw Farms Tar Trenches",
+      "image": "https://wiki.subnautica.com/sn2/images/thumb/Trench_Lantern_render.png/720px-Trench_Lantern_render.png?9c9ef",
+      "localizedTitles": {
+        "zh-cn": "Trench Lantern",
+        "ru": "Trench Lantern"
+      },
+      "localizedTerms": {
+        "zh-cn": "Great Jaw Farms Trench Lantern Tar Trenches 巨颚贝",
+        "ru": "Great Jaw Farms Trench Lantern Tar Trenches Устрица-живоглот"
+      }
+    },
+    {
       "title": "Troilite",
       "type": "Resource",
       "href": "guide/resources/troilite.html",
-      "terms": "Troilite Mineralized Clinker Raw Materials Karakorum Metal Farms",
+      "terms": "Troilite Mineralized Clinker Raw Materials Collection Zone Great Jaw Farms Homestead Ruins Karakorum Metal Farms Tar Flats",
       "image": "https://wiki.subnautica.com/sn2/images/Troilite.png?fbc02",
       "localizedTitles": {
         "zh-cn": "磁黄铁矿",
         "ru": "Троилит"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 矿化熟料 金属农场 磁黄铁矿",
-        "ru": "Металлические фермы Каракорума Минерализованный шлак Металлическая ферма Троилит"
+        "zh-cn": "喀喇昆仑金属农场 矿化熟料 Collection Zone Great Jaw Farms Homestead Ruins 金属农场 巨颚贝 Tar Flats 磁黄铁矿",
+        "ru": "Металлические фермы Каракорума Минерализованный шлак Collection Zone Great Jaw Farms Homestead Ruins Металлическая ферма Устрица-живоглот Tar Flats Троилит"
       }
     },
     {
       "title": "Twin Sitaray",
       "type": "Creature",
       "href": "guide/creatures/twin-sitaray.html",
-      "terms": "Twin Sitaray Aggressive Mobile Predators Sitaroid gemini \"sitar-like twins\" Karakorum Metal Farms Root Canyon",
+      "terms": "Twin Sitaray Aggressive Mobile Predators Sitaroid gemini \"sitar-like twins\" Homestead Ruins Karakorum Metal Farms Root Canyon",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Twin_Sitaray_render.png/720px-Twin_Sitaray_render.png?7ef49",
       "localizedTitles": {
         "zh-cn": "孪生西塔鳐",
         "ru": "Двойной ситар"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 孪生西塔鳐 根系峡谷 金属农场",
-        "ru": "Металлические фермы Каракорума Двойной ситар Корневой каньон Металлическая ферма"
+        "zh-cn": "喀喇昆仑金属农场 Homestead Ruins 孪生西塔鳐 根系峡谷 金属农场",
+        "ru": "Металлические фермы Каракорума Homestead Ruins Двойной ситар Корневой каньон Металлическая ферма"
       }
     },
     {

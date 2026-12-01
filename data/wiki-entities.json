@@ -1,20 +1,20 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-11-27T12:46:03.374Z",
+  "generatedAt": "2026-12-01T21:33:21.614Z",
   "source": "https://wiki.subnautica.com/sn2/api.php",
   "license": {
     "name": "CC BY-NC-SA 3.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
   },
-  "publishedCount": 87,
+  "publishedCount": 100,
   "excludedCount": 0,
   "counts": {
-    "resources": 33,
-    "creatures": 33,
+    "resources": 38,
+    "creatures": 41,
     "vehicles": 3,
     "biomes": 18
   },
-  "imageCount": 86,
+  "imageCount": 99,
   "entities": [
     {
       "id": "acidic-raion-pouch",
@@ -66,10 +66,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Atacamite",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Atacamite&oldid=24928",
-        "revisionId": 24928,
-        "revisionTimestamp": "2026-10-12T19:51:27Z",
-        "fetchedAt": "2026-10-13T10:47:02.411Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Atacamite&oldid=30129",
+        "revisionId": 30129,
+        "revisionTimestamp": "2026-12-01T16:11:20Z",
+        "fetchedAt": "2026-12-01T21:33:22.447Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -79,8 +79,10 @@
         "source": "Atacamite Deposit",
         "group": "Raw Materials",
         "biomes": [
+          "Great Jaw Farms",
+          "Homestead Ruins",
           "Karakorum Metal Farms",
-          "Karakorum Power Plant"
+          "Root Canyon"
         ]
       },
       "media": {
@@ -105,10 +107,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Axum_Bacterial_Culture",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Axum_Bacterial_Culture&oldid=28048",
-        "revisionId": 28048,
-        "revisionTimestamp": "2026-11-14T23:54:07Z",
-        "fetchedAt": "2026-11-15T11:13:56.171Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Axum_Bacterial_Culture&oldid=31069",
+        "revisionId": 31069,
+        "revisionTimestamp": "2026-12-01T18:02:55Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -118,6 +120,7 @@
         "source": "Harvesting",
         "group": "Raw Materials",
         "biomes": [
+          "Collection Zone",
           "Karakorum Metal Farms"
         ]
       },
@@ -142,10 +145,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Axum_Ingot",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Axum_Ingot&oldid=25626",
-        "revisionId": 25626,
-        "revisionTimestamp": "2026-10-24T09:37:00Z",
-        "fetchedAt": "2026-10-25T08:33:27.932Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Axum_Ingot&oldid=30099",
+        "revisionId": 30099,
+        "revisionTimestamp": "2026-12-01T15:53:31Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -153,7 +156,7 @@
       },
       "facts": {
         "source": "Crafting",
-        "group": "Ingots",
+        "group": "Processed Materials",
         "biomes": []
       },
       "media": {
@@ -181,10 +184,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Basic_First_Aid_Kit",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Basic_First_Aid_Kit&oldid=27306",
-        "revisionId": 27306,
-        "revisionTimestamp": "2026-11-02T17:44:21Z",
-        "fetchedAt": "2026-11-08T15:07:30.495Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Basic_First_Aid_Kit&oldid=30038",
+        "revisionId": 30038,
+        "revisionTimestamp": "2026-12-01T01:41:10Z",
+        "fetchedAt": "2026-12-01T21:33:22.447Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -222,10 +225,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Blackthorn",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Blackthorn&oldid=27295",
-        "revisionId": 27295,
-        "revisionTimestamp": "2026-11-02T17:33:16Z",
-        "fetchedAt": "2026-11-08T15:07:31.551Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Blackthorn&oldid=30109",
+        "revisionId": 30109,
+        "revisionTimestamp": "2026-12-01T16:03:50Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -238,7 +241,10 @@
         "species": "Monopter astrapakantha \"one-finned lightning-thorn\"",
         "nutrition": "",
         "biomes": [
-          "Karakorum Metal Farms"
+          "Great Jaw Farms",
+          "Karakorum Metal Farms",
+          "Tar Flats",
+          "Tar Trenches"
         ]
       },
       "media": {
@@ -262,16 +268,15 @@
         "Lifeforms with Variants",
         "Passive",
         "Scannables",
-        "Section stubs",
         "Uncooked Food"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Bluemoon",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Bluemoon&oldid=27294",
-        "revisionId": 27294,
-        "revisionTimestamp": "2026-11-02T17:33:00Z",
-        "fetchedAt": "2026-11-08T15:07:31.550Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Bluemoon&oldid=31077",
+        "revisionId": 31077,
+        "revisionTimestamp": "2026-12-01T18:18:16Z",
+        "fetchedAt": "2026-12-01T21:33:23.181Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -312,10 +317,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Bullethead",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Bullethead&oldid=25838",
-        "revisionId": 25838,
-        "revisionTimestamp": "2026-10-25T19:12:16Z",
-        "fetchedAt": "2026-10-26T09:08:01.127Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Bullethead&oldid=31209",
+        "revisionId": 31209,
+        "revisionTimestamp": "2026-12-01T19:33:58Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -341,6 +346,41 @@
       }
     },
     {
+      "id": "caustic-lye",
+      "title": "Caustic Lye",
+      "kind": "resources",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Crafted with Resource Crusher",
+        "Raw Materials"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Caustic_Lye",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Caustic_Lye&oldid=30170",
+        "revisionId": 30170,
+        "revisionTimestamp": "2026-12-01T16:27:27Z",
+        "fetchedAt": "2026-12-01T21:33:22.449Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "source": "",
+        "group": "Raw Materials",
+        "biomes": []
+      },
+      "media": {
+        "fileName": "Caustic Lye.png",
+        "url": "https://wiki.subnautica.com/sn2/images/Caustic_Lye.png?4b693",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Caustic_Lye.png",
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
       "id": "celestine",
       "title": "Celestine",
       "kind": "resources",
@@ -355,10 +395,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Celestine",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Celestine&oldid=27084",
-        "revisionId": 27084,
-        "revisionTimestamp": "2026-10-31T09:50:01Z",
-        "fetchedAt": "2026-10-31T16:54:46.754Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Celestine&oldid=31323",
+        "revisionId": 31323,
+        "revisionTimestamp": "2026-12-01T21:01:55Z",
+        "fetchedAt": "2026-12-01T21:33:22.447Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -369,10 +409,10 @@
         "group": "Raw Materials",
         "biomes": [
           "Intermediary Basin",
-          "Needler Nest",
-          "Karakorum Power Plant",
+          "Karakorum Metal Farms",
+          "Overgrown Ruins",
           "Root Canyon",
-          "Karakorum Metal Farms"
+          "Tar Flats"
         ]
       },
       "media": {
@@ -400,10 +440,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Cerathecan",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Cerathecan&oldid=28183",
-        "revisionId": 28183,
-        "revisionTimestamp": "2026-11-20T18:03:45Z",
-        "fetchedAt": "2026-11-21T11:25:02.452Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Cerathecan&oldid=31334",
+        "revisionId": 31334,
+        "revisionTimestamp": "2026-12-01T21:08:24Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -416,7 +456,8 @@
         "species": "Exile cerathecan ”the horn-cupped exile”",
         "nutrition": "",
         "biomes": [
-          "Overgrown Ruins"
+          "Overgrown Ruins",
+          "Root Canyon"
         ]
       },
       "media": {
@@ -434,16 +475,15 @@
       "status": "wiki-backed",
       "exclusionReasons": [],
       "categories": [
-        "Experimental content",
         "Tar Delta biomes"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Collection_Zone",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Collection_Zone&oldid=28333",
-        "revisionId": 28333,
-        "revisionTimestamp": "2026-11-25T02:55:44Z",
-        "fetchedAt": "2026-11-25T13:11:55.431Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Collection_Zone&oldid=30998",
+        "revisionId": 30998,
+        "revisionTimestamp": "2026-12-01T17:11:20Z",
+        "fetchedAt": "2026-12-01T21:33:24.751Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -480,10 +520,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Collector_Leviathan",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Collector_Leviathan&oldid=28403",
-        "revisionId": 28403,
-        "revisionTimestamp": "2026-11-26T15:05:52Z",
-        "fetchedAt": "2026-11-27T12:46:04.334Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Collector_Leviathan&oldid=29738",
+        "revisionId": 29738,
+        "revisionTimestamp": "2026-11-30T22:08:19Z",
+        "fetchedAt": "2026-12-01T21:33:23.181Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -523,10 +563,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Conduit_Crystal",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Conduit_Crystal&oldid=24909",
-        "revisionId": 24909,
-        "revisionTimestamp": "2026-10-12T19:38:00Z",
-        "fetchedAt": "2026-10-13T10:47:02.412Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Conduit_Crystal&oldid=31324",
+        "revisionId": 31324,
+        "revisionTimestamp": "2026-12-01T21:02:12Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -561,10 +601,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Copper",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Copper&oldid=24393",
-        "revisionId": 24393,
-        "revisionTimestamp": "2026-10-06T01:43:27Z",
-        "fetchedAt": "2026-10-10T06:00:00.700Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Copper&oldid=30133",
+        "revisionId": 30133,
+        "revisionTimestamp": "2026-12-01T16:12:16Z",
+        "fetchedAt": "2026-12-01T21:33:22.445Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -574,15 +614,19 @@
         "source": "Copper Node, Copper Deposit",
         "group": "Raw Materials",
         "biomes": [
-          "Shallows",
+          "Collection Zone",
           "Dolerite Spires",
-          "Plateaus",
           "Graveyard",
-          "Necrolei Hills",
-          "Lead Zone",
+          "Great Jaw Farms",
+          "Homestead Ruins",
           "Intermediary Basin",
+          "Lead Zone",
+          "Necrolei Hills",
           "Overgrown Ruins",
-          "Needler Nest"
+          "Plateaus",
+          "Shallows",
+          "Tar Flats",
+          "Tar Trenches"
         ]
       },
       "media": {
@@ -606,10 +650,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Copper_Ingot",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Copper_Ingot&oldid=20239",
-        "revisionId": 20239,
-        "revisionTimestamp": "2026-08-12T12:08:49Z",
-        "fetchedAt": "2026-08-15T17:52:33.492Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Copper_Ingot&oldid=30093",
+        "revisionId": 30093,
+        "revisionTimestamp": "2026-12-01T15:52:25Z",
+        "fetchedAt": "2026-12-01T21:33:22.445Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -617,7 +661,7 @@
       },
       "facts": {
         "source": "Crafting",
-        "group": "Ingots",
+        "group": "Processed Materials",
         "biomes": []
       },
       "media": {
@@ -643,10 +687,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Coral_Crab",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Coral_Crab&oldid=27955",
-        "revisionId": 27955,
-        "revisionTimestamp": "2026-11-10T20:16:23Z",
-        "fetchedAt": "2026-11-11T11:11:55.052Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Coral_Crab&oldid=29963",
+        "revisionId": 29963,
+        "revisionTimestamp": "2026-11-30T23:32:17Z",
+        "fetchedAt": "2026-12-01T21:33:23.181Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -686,10 +730,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Crab_Feces",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Crab_Feces&oldid=27334",
-        "revisionId": 27334,
-        "revisionTimestamp": "2026-11-02T17:51:39Z",
-        "fetchedAt": "2026-11-08T15:07:30.497Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Crab_Feces&oldid=31325",
+        "revisionId": 31325,
+        "revisionTimestamp": "2026-12-01T21:02:32Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -723,10 +767,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Creature_Enamel",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Creature_Enamel&oldid=24398",
-        "revisionId": 24398,
-        "revisionTimestamp": "2026-10-06T01:45:20Z",
-        "fetchedAt": "2026-10-10T06:00:00.709Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Creature_Enamel&oldid=31250",
+        "revisionId": 31250,
+        "revisionTimestamp": "2026-12-01T19:58:31Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -761,10 +805,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Dead_Coral_Crab",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Dead_Coral_Crab&oldid=27253",
-        "revisionId": 27253,
-        "revisionTimestamp": "2026-11-01T16:52:24Z",
-        "fetchedAt": "2026-11-08T15:07:31.552Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Dead_Coral_Crab&oldid=29936",
+        "revisionId": 29936,
+        "revisionTimestamp": "2026-11-30T23:08:14Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -804,10 +848,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Deepwing_Brooder",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Deepwing_Brooder&oldid=23778",
-        "revisionId": 23778,
-        "revisionTimestamp": "2026-09-20T17:34:30Z",
-        "fetchedAt": "2026-09-21T09:06:40.604Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Deepwing_Brooder&oldid=31210",
+        "revisionId": 31210,
+        "revisionTimestamp": "2026-12-01T19:35:31Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -884,10 +928,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Epicurean",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Epicurean&oldid=24887",
-        "revisionId": 24887,
-        "revisionTimestamp": "2026-10-12T18:32:46Z",
-        "fetchedAt": "2026-10-13T10:47:02.806Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Epicurean&oldid=29742",
+        "revisionId": 29742,
+        "revisionTimestamp": "2026-11-30T22:09:28Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -929,10 +973,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Flash_Slug",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Flash_Slug&oldid=27292",
-        "revisionId": 27292,
-        "revisionTimestamp": "2026-11-02T17:32:37Z",
-        "fetchedAt": "2026-11-08T15:07:31.552Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Flash_Slug&oldid=29744",
+        "revisionId": 29744,
+        "revisionTimestamp": "2026-11-30T22:10:03Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -973,10 +1017,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Foureye",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Foureye&oldid=25993",
-        "revisionId": 25993,
-        "revisionTimestamp": "2026-10-27T09:21:44Z",
-        "fetchedAt": "2026-10-31T16:54:48.115Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Foureye&oldid=29745",
+        "revisionId": 29745,
+        "revisionTimestamp": "2026-11-30T22:10:20Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1019,10 +1063,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Geordie",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Geordie&oldid=27291",
-        "revisionId": 27291,
-        "revisionTimestamp": "2026-11-02T17:32:22Z",
-        "fetchedAt": "2026-11-08T15:07:31.551Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Geordie&oldid=29892",
+        "revisionId": 29892,
+        "revisionTimestamp": "2026-11-30T22:51:09Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1059,10 +1103,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Germanium_Ingot",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Germanium_Ingot&oldid=21471",
-        "revisionId": 21471,
-        "revisionTimestamp": "2026-08-19T18:53:17Z",
-        "fetchedAt": "2026-08-24T17:09:26.568Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Germanium_Ingot&oldid=31326",
+        "revisionId": 31326,
+        "revisionTimestamp": "2026-12-01T21:03:12Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1070,7 +1114,7 @@
       },
       "facts": {
         "source": "Processor",
-        "group": "Ingots",
+        "group": "Processed Materials",
         "biomes": []
       },
       "media": {
@@ -1135,10 +1179,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Gold",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Gold&oldid=24924",
-        "revisionId": 24924,
-        "revisionTimestamp": "2026-10-12T19:48:31Z",
-        "fetchedAt": "2026-10-13T10:47:02.409Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Gold&oldid=31253",
+        "revisionId": 31253,
+        "revisionTimestamp": "2026-12-01T20:01:36Z",
+        "fetchedAt": "2026-12-01T21:33:22.446Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1149,9 +1193,10 @@
         "group": "Raw Materials",
         "biomes": [
           "Graveyard",
-          "Graveyard Caves",
+          "Karakorum Metal Farms",
           "Root Canyon",
-          "Thermal Vent Clusters"
+          "Tar Flats",
+          "Tar Trenches"
         ]
       },
       "media": {
@@ -1175,10 +1220,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Gold_Ingot",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Gold_Ingot&oldid=22286",
-        "revisionId": 22286,
-        "revisionTimestamp": "2026-08-27T03:35:54Z",
-        "fetchedAt": "2026-08-30T12:45:14.311Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Gold_Ingot&oldid=31338",
+        "revisionId": 31338,
+        "revisionTimestamp": "2026-12-01T21:09:29Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1186,13 +1231,48 @@
       },
       "facts": {
         "source": "Crafting",
-        "group": "Ingots",
+        "group": "Processed Materials",
         "biomes": []
       },
       "media": {
         "fileName": "Gold Ingot.png",
         "url": "https://wiki.subnautica.com/sn2/images/Gold_Ingot.png?08e9d",
         "filePage": "https://wiki.subnautica.com/sn2/File:Gold_Ingot.png",
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "id": "graphene-ingot",
+      "title": "Graphene Ingot",
+      "kind": "resources",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Crafted with Processor",
+        "Processed Materials"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Graphene_Ingot",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Graphene_Ingot&oldid=30199",
+        "revisionId": 30199,
+        "revisionTimestamp": "2026-12-01T16:33:32Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "source": "",
+        "group": "Processed Materials",
+        "biomes": []
+      },
+      "media": {
+        "fileName": "Graphene Ingot.png",
+        "url": "https://wiki.subnautica.com/sn2/images/Graphene_Ingot.png?d821b",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Graphene_Ingot.png",
         "width": 256,
         "height": 256
       }
@@ -1280,16 +1360,15 @@
       "status": "wiki-backed",
       "exclusionReasons": [],
       "categories": [
-        "Experimental content",
         "Tar Delta biomes"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Great_Jaw_Farms",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Great_Jaw_Farms&oldid=28342",
-        "revisionId": 28342,
-        "revisionTimestamp": "2026-11-25T04:20:58Z",
-        "fetchedAt": "2026-11-25T13:11:55.431Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Great_Jaw_Farms&oldid=30999",
+        "revisionId": 30999,
+        "revisionTimestamp": "2026-12-01T17:11:41Z",
+        "fetchedAt": "2026-12-01T21:33:24.751Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1325,10 +1404,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Halfmoon",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Halfmoon&oldid=27290",
-        "revisionId": 27290,
-        "revisionTimestamp": "2026-11-02T17:32:09Z",
-        "fetchedAt": "2026-11-08T15:07:31.550Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Halfmoon&oldid=31299",
+        "revisionId": 31299,
+        "revisionTimestamp": "2026-12-01T20:31:51Z",
+        "fetchedAt": "2026-12-01T21:33:23.181Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1338,7 +1417,7 @@
         "attitude": "Passive",
         "type": "Mobile",
         "group": "Foragers",
-        "species": "Moliform luna “Mola-shaped moon”",
+        "species": "Moliform semiluna “Mola-shaped moon”",
         "nutrition": "",
         "biomes": [
           "Shallows",
@@ -1370,10 +1449,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Hammerhead",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hammerhead&oldid=25989",
-        "revisionId": 25989,
-        "revisionTimestamp": "2026-10-27T09:19:58Z",
-        "fetchedAt": "2026-10-31T16:54:48.113Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hammerhead&oldid=29885",
+        "revisionId": 29885,
+        "revisionTimestamp": "2026-11-30T22:49:10Z",
+        "fetchedAt": "2026-12-01T21:33:23.180Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1416,10 +1495,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Harvestmoon",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Harvestmoon&oldid=27286",
-        "revisionId": 27286,
-        "revisionTimestamp": "2026-11-02T17:30:53Z",
-        "fetchedAt": "2026-11-08T15:07:31.549Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Harvestmoon&oldid=31127",
+        "revisionId": 31127,
+        "revisionTimestamp": "2026-12-01T18:47:48Z",
+        "fetchedAt": "2026-12-01T21:33:23.181Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1451,16 +1530,15 @@
       "status": "wiki-backed",
       "exclusionReasons": [],
       "categories": [
-        "Experimental content",
         "Tar Delta biomes"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Homestead_Ruins",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Homestead_Ruins&oldid=28436",
-        "revisionId": 28436,
-        "revisionTimestamp": "2026-11-26T18:28:24Z",
-        "fetchedAt": "2026-11-27T12:46:05.592Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Homestead_Ruins&oldid=31001",
+        "revisionId": 31001,
+        "revisionTimestamp": "2026-12-01T17:11:57Z",
+        "fetchedAt": "2026-12-01T21:33:24.751Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1493,10 +1571,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Houndgar",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Houndgar&oldid=23776",
-        "revisionId": 23776,
-        "revisionTimestamp": "2026-09-20T17:31:25Z",
-        "fetchedAt": "2026-09-21T09:06:40.604Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Houndgar&oldid=29746",
+        "revisionId": 29746,
+        "revisionTimestamp": "2026-11-30T22:10:34Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1538,10 +1616,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Hoverthorn",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hoverthorn&oldid=27289",
-        "revisionId": 27289,
-        "revisionTimestamp": "2026-11-02T17:31:55Z",
-        "fetchedAt": "2026-11-08T15:07:31.551Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hoverthorn&oldid=31212",
+        "revisionId": 31212,
+        "revisionTimestamp": "2026-12-01T19:36:34Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1554,6 +1632,7 @@
         "species": "Monopter astrapakantha \"one-finned lightning-thorn\"",
         "nutrition": "",
         "biomes": [
+          "Great Jaw Farms",
           "Karakorum Metal Farms",
           "Overgrown Ruins",
           "Root Canyon"
@@ -1582,10 +1661,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Hycean",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hycean&oldid=25994",
-        "revisionId": 25994,
-        "revisionTimestamp": "2026-10-27T09:22:01Z",
-        "fetchedAt": "2026-10-31T16:54:48.116Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hycean&oldid=29748",
+        "revisionId": 29748,
+        "revisionTimestamp": "2026-11-30T22:11:02Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1611,6 +1690,41 @@
       }
     },
     {
+      "id": "hydraulic-bulb",
+      "title": "Hydraulic Bulb",
+      "kind": "resources",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Bioreactor fuel",
+        "Raw Materials"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Hydraulic_Bulb",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hydraulic_Bulb&oldid=31340",
+        "revisionId": 31340,
+        "revisionTimestamp": "2026-12-01T21:10:15Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "source": "",
+        "group": "Raw Materials",
+        "biomes": []
+      },
+      "media": {
+        "fileName": "Hydraulic Bulb.png",
+        "url": "https://wiki.subnautica.com/sn2/images/Hydraulic_Bulb.png?45c37",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Hydraulic_Bulb.png",
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
       "id": "intermediary-basin",
       "title": "Intermediary Basin",
       "kind": "biomes",
@@ -1623,10 +1737,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Intermediary_Basin",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Intermediary_Basin&oldid=27770",
-        "revisionId": 27770,
-        "revisionTimestamp": "2026-11-06T02:22:53Z",
-        "fetchedAt": "2026-11-08T15:07:34.407Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Intermediary_Basin&oldid=30105",
+        "revisionId": 30105,
+        "revisionTimestamp": "2026-12-01T16:02:12Z",
+        "fetchedAt": "2026-12-01T21:33:24.751Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1634,7 +1748,10 @@
       },
       "facts": {
         "depth": "0-360m",
-        "pointsOfInterest": []
+        "pointsOfInterest": [
+          "Corroded Dive Elevator",
+          "Shattered Dam"
+        ]
       },
       "media": {
         "fileName": "Intermediary Basin.png",
@@ -1659,10 +1776,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Jelly_Ring",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Jelly_Ring&oldid=25388",
-        "revisionId": 25388,
-        "revisionTimestamp": "2026-10-17T14:01:08Z",
-        "fetchedAt": "2026-10-20T16:13:32.785Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Jelly_Ring&oldid=30121",
+        "revisionId": 30121,
+        "revisionTimestamp": "2026-12-01T16:05:54Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1676,13 +1793,60 @@
         "nutrition": "",
         "biomes": [
           "Graveyard",
-          "Root Canyon"
+          "Root Canyon",
+          "Tar Flats",
+          "Tar Trenches"
         ]
       },
       "media": {
         "fileName": "Jelly Ring render.png",
         "url": "https://wiki.subnautica.com/sn2/images/thumb/Jelly_Ring_render.png/720px-Jelly_Ring_render.png?23478",
         "filePage": "https://wiki.subnautica.com/sn2/File:Jelly_Ring_render.png",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "id": "jellyfish-b",
+      "title": "Jellyfish B",
+      "kind": "creatures",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Bioscannables",
+        "Foragers",
+        "Needs In-Game Screenshots",
+        "Scannables",
+        "Unofficially named content"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Jellyfish_B",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Jellyfish_B&oldid=30206",
+        "revisionId": 30206,
+        "revisionTimestamp": "2026-12-01T16:33:53Z",
+        "fetchedAt": "2026-12-01T21:33:23.184Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "attitude": "",
+        "type": "Mobile",
+        "group": "Foragers",
+        "species": "",
+        "nutrition": "",
+        "biomes": [
+          "Great Jaw Farms",
+          "Homestead Ruins",
+          "Tar Flats"
+        ]
+      },
+      "media": {
+        "fileName": "Jellyfish B render.png",
+        "url": "https://wiki.subnautica.com/sn2/images/thumb/Jellyfish_B_render.png/720px-Jellyfish_B_render.png?7044b",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Jellyfish_B_render.png",
         "width": 720,
         "height": 720
       }
@@ -1702,10 +1866,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Jetocaris",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Jetocaris&oldid=23777",
-        "revisionId": 23777,
-        "revisionTimestamp": "2026-09-20T17:33:04Z",
-        "fetchedAt": "2026-09-21T09:06:40.604Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Jetocaris&oldid=30008",
+        "revisionId": 30008,
+        "revisionTimestamp": "2026-12-01T00:49:50Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1744,10 +1908,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Karakorum_Metal_Farms",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Karakorum_Metal_Farms&oldid=25849",
-        "revisionId": 25849,
-        "revisionTimestamp": "2026-10-25T19:18:51Z",
-        "fetchedAt": "2026-10-26T09:08:02.881Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Karakorum_Metal_Farms&oldid=31238",
+        "revisionId": 31238,
+        "revisionTimestamp": "2026-12-01T19:52:23Z",
+        "fetchedAt": "2026-12-01T21:33:24.751Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1780,10 +1944,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Lead",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Lead&oldid=24378",
-        "revisionId": 24378,
-        "revisionTimestamp": "2026-10-06T01:35:10Z",
-        "fetchedAt": "2026-10-10T06:00:00.705Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Lead&oldid=30135",
+        "revisionId": 30135,
+        "revisionTimestamp": "2026-12-01T16:12:59Z",
+        "fetchedAt": "2026-12-01T21:33:22.446Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1793,8 +1957,11 @@
         "source": "Lead Node, Lead Deposit",
         "group": "Raw Materials",
         "biomes": [
+          "Collection Zone",
           "Lead Zone",
-          "Overgrown Ruins"
+          "Overgrown Ruins",
+          "Tar Flats",
+          "Tar Trenches"
         ]
       },
       "media": {
@@ -1856,10 +2023,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Lithium",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Lithium&oldid=23797",
-        "revisionId": 23797,
-        "revisionTimestamp": "2026-09-20T17:53:05Z",
-        "fetchedAt": "2026-09-21T09:06:40.096Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Lithium&oldid=30136",
+        "revisionId": 30136,
+        "revisionTimestamp": "2026-12-01T16:13:23Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1869,8 +2036,9 @@
         "source": "Lithium Deposit",
         "group": "Raw Materials",
         "biomes": [
-          "Graveyard Caves",
-          "Great Jaw"
+          "Dolerite Spires",
+          "Graveyard",
+          "Great Jaw Farms"
         ]
       },
       "media": {
@@ -1896,10 +2064,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Marrowbreach",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Marrowbreach&oldid=28117",
-        "revisionId": 28117,
-        "revisionTimestamp": "2026-11-17T21:25:08Z",
-        "fetchedAt": "2026-11-18T11:56:06.819Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Marrowbreach&oldid=30124",
+        "revisionId": 30124,
+        "revisionTimestamp": "2026-12-01T16:06:28Z",
+        "fetchedAt": "2026-12-01T21:33:23.180Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1912,9 +2080,10 @@
         "species": "Mango marrowbreach \"Marrowbreach shark\"",
         "nutrition": "",
         "biomes": [
-          "Shallows",
+          "Graveyard",
           "Plateaus",
-          "Graveyard"
+          "Shallows",
+          "Tar Flats"
         ]
       },
       "media": {
@@ -1957,6 +2126,42 @@
         "fileName": "Medical Gel Sac.png",
         "url": "https://wiki.subnautica.com/sn2/images/Medical_Gel_Sac.png?ece6e",
         "filePage": "https://wiki.subnautica.com/sn2/File:Medical_Gel_Sac.png",
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "id": "methane-clathrate",
+      "title": "Methane Clathrate",
+      "kind": "resources",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Bioreactor fuel",
+        "Crafted with Resource Crusher",
+        "Raw Materials"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Methane_Clathrate",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Methane_Clathrate&oldid=30213",
+        "revisionId": 30213,
+        "revisionTimestamp": "2026-12-01T16:34:18Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "source": "",
+        "group": "Raw Materials",
+        "biomes": []
+      },
+      "media": {
+        "fileName": "Methane Clathrate.png",
+        "url": "https://wiki.subnautica.com/sn2/images/Methane_Clathrate.png?176b5",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Methane_Clathrate.png",
         "width": 256,
         "height": 256
       }
@@ -2093,10 +2298,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Needler_Mango",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Needler_Mango&oldid=28126",
-        "revisionId": 28126,
-        "revisionTimestamp": "2026-11-17T22:21:26Z",
-        "fetchedAt": "2026-11-18T11:56:06.822Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Needler_Mango&oldid=29754",
+        "revisionId": 29754,
+        "revisionTimestamp": "2026-11-30T22:12:01Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2135,10 +2340,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Nibbler_Mango",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Nibbler_Mango&oldid=28125",
-        "revisionId": 28125,
-        "revisionTimestamp": "2026-11-17T22:20:29Z",
-        "fetchedAt": "2026-11-18T11:56:06.820Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Nibbler_Mango&oldid=31213",
+        "revisionId": 31213,
+        "revisionTimestamp": "2026-12-01T19:37:50Z",
+        "fetchedAt": "2026-12-01T21:33:23.181Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2255,10 +2460,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Periscopic_Clowncrab",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Periscopic_Clowncrab&oldid=25447",
-        "revisionId": 25447,
-        "revisionTimestamp": "2026-10-17T17:55:13Z",
-        "fetchedAt": "2026-10-20T16:13:32.784Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Periscopic_Clowncrab&oldid=30040",
+        "revisionId": 30040,
+        "revisionTimestamp": "2026-12-01T01:41:58Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2296,10 +2501,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Plasteel_Ingot",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Plasteel_Ingot&oldid=23459",
-        "revisionId": 23459,
-        "revisionTimestamp": "2026-09-14T19:12:38Z",
-        "fetchedAt": "2026-09-15T08:47:52.994Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Plasteel_Ingot&oldid=31255",
+        "revisionId": 31255,
+        "revisionTimestamp": "2026-12-01T20:03:07Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2307,7 +2512,7 @@
       },
       "facts": {
         "source": "Crafting",
-        "group": "Ingots",
+        "group": "Processed Materials",
         "biomes": []
       },
       "media": {
@@ -2372,10 +2577,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Pneuma",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Pneuma&oldid=27288",
-        "revisionId": 27288,
-        "revisionTimestamp": "2026-11-02T17:31:28Z",
-        "fetchedAt": "2026-11-08T15:07:31.551Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Pneuma&oldid=31339",
+        "revisionId": 31339,
+        "revisionTimestamp": "2026-12-01T21:09:50Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2388,7 +2593,8 @@
         "species": "Pneuma pneuma “Wind wind”",
         "nutrition": "",
         "biomes": [
-          "Overgrown Ruins"
+          "Overgrown Ruins",
+          "Root Canyon"
         ]
       },
       "media": {
@@ -2413,10 +2619,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Quartz",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Quartz&oldid=24409",
-        "revisionId": 24409,
-        "revisionTimestamp": "2026-10-06T01:49:35Z",
-        "fetchedAt": "2026-10-10T06:00:00.706Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Quartz&oldid=31327",
+        "revisionId": 31327,
+        "revisionTimestamp": "2026-12-01T21:03:49Z",
+        "fetchedAt": "2026-12-01T21:33:22.447Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2438,6 +2644,93 @@
       }
     },
     {
+      "id": "raythorn",
+      "title": "Raythorn",
+      "kind": "creatures",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Bioscannables",
+        "Foragers",
+        "Lifeforms with Variants",
+        "Needs In-Game Screenshots",
+        "Passive",
+        "Scannables"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Raythorn",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Raythorn&oldid=30233",
+        "revisionId": 30233,
+        "revisionTimestamp": "2026-12-01T16:35:20Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "attitude": "Passive",
+        "type": "Mobile",
+        "group": "Foragers",
+        "species": "",
+        "nutrition": "",
+        "biomes": [
+          "Necrolei Hills",
+          "Tar Flats"
+        ]
+      },
+      "media": {
+        "fileName": "Raythorn Necrolei render.png",
+        "url": "https://wiki.subnautica.com/sn2/images/thumb/Raythorn_Necrolei_render.png/720px-Raythorn_Necrolei_render.png?31088",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Raythorn_Necrolei_render.png",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "id": "rift-jelly",
+      "title": "Rift Jelly",
+      "kind": "creatures",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Foragers",
+        "Incomplete references",
+        "Needs In-Game Screenshots"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Rift_Jelly",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Rift_Jelly&oldid=30236",
+        "revisionId": 30236,
+        "revisionTimestamp": "2026-12-01T16:35:30Z",
+        "fetchedAt": "2026-12-01T21:33:23.184Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "attitude": "",
+        "type": "Mobile",
+        "group": "Foragers",
+        "species": "",
+        "nutrition": "",
+        "biomes": [
+          "Great Jaw Farms",
+          "Tar Trenches"
+        ]
+      },
+      "media": {
+        "fileName": "Rift Jelly render.png",
+        "url": "https://wiki.subnautica.com/sn2/images/thumb/Rift_Jelly_render.png/720px-Rift_Jelly_render.png?5fdab",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Rift_Jelly_render.png",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
       "id": "ringbearer-krill",
       "title": "Ringbearer Krill",
       "kind": "creatures",
@@ -2449,10 +2742,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Ringbearer_Krill",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Ringbearer_Krill&oldid=11301",
-        "revisionId": 11301,
-        "revisionTimestamp": "2026-06-03T21:51:41Z",
-        "fetchedAt": "2026-07-12T12:33:05.174Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Ringbearer_Krill&oldid=30266",
+        "revisionId": 30266,
+        "revisionTimestamp": "2026-12-01T16:38:43Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2462,7 +2755,7 @@
         "attitude": "",
         "type": "",
         "group": "",
-        "species": "Krill krikophore \"ringbearer krill\"",
+        "species": "Tektonokaris krikophore \"ringbearing builder shrimp\"",
         "nutrition": "",
         "biomes": []
       },
@@ -2519,10 +2812,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Salt",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Salt&oldid=24352",
-        "revisionId": 24352,
-        "revisionTimestamp": "2026-10-06T01:06:31Z",
-        "fetchedAt": "2026-10-10T06:00:00.705Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Salt&oldid=30137",
+        "revisionId": 30137,
+        "revisionTimestamp": "2026-12-01T16:13:40Z",
+        "fetchedAt": "2026-12-01T21:33:22.446Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2532,10 +2825,12 @@
         "source": "Salt Node, Salt Deposit",
         "group": "Raw Materials",
         "biomes": [
+          "Collection Zone",
           "Graveyard",
           "Intermediary Basin",
           "Overgrown Ruins",
-          "Root Canyon"
+          "Root Canyon",
+          "Tar Flats"
         ]
       },
       "media": {
@@ -2562,10 +2857,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Sandspear",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Sandspear&oldid=24598",
-        "revisionId": 24598,
-        "revisionTimestamp": "2026-10-07T20:13:22Z",
-        "fetchedAt": "2026-10-10T06:00:02.528Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Sandspear&oldid=30027",
+        "revisionId": 30027,
+        "revisionTimestamp": "2026-12-01T01:37:27Z",
+        "fetchedAt": "2026-12-01T21:33:23.182Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2588,6 +2883,51 @@
         "fileName": "Sandspear render.png",
         "url": "https://wiki.subnautica.com/sn2/images/thumb/Sandspear_render.png/720px-Sandspear_render.png?15b91",
         "filePage": "https://wiki.subnautica.com/sn2/File:Sandspear_render.png",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "id": "sea-olive",
+      "title": "Sea Olive",
+      "kind": "creatures",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Bioreactor fuel",
+        "Bioscannables",
+        "Foragers",
+        "Passive",
+        "Scannables",
+        "Uncooked Food"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Sea_Olive",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Sea_Olive&oldid=30239",
+        "revisionId": 30239,
+        "revisionTimestamp": "2026-12-01T16:35:45Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "attitude": "Passive",
+        "type": "Mobile",
+        "group": "Foragers",
+        "species": "",
+        "nutrition": "",
+        "biomes": [
+          "Great Jaw Farms",
+          "Tar Trenches"
+        ]
+      },
+      "media": {
+        "fileName": "Sea olive render.png",
+        "url": "https://wiki.subnautica.com/sn2/images/thumb/Sea_olive_render.png/720px-Sea_olive_render.png?a0e71",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Sea_olive_render.png",
         "width": 720,
         "height": 720
       }
@@ -2647,10 +2987,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Shiver_Leviathan",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Shiver_Leviathan&oldid=25630",
-        "revisionId": 25630,
-        "revisionTimestamp": "2026-10-24T10:23:58Z",
-        "fetchedAt": "2026-10-25T08:33:28.343Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Shiver_Leviathan&oldid=29762",
+        "revisionId": 29762,
+        "revisionTimestamp": "2026-11-30T22:13:38Z",
+        "fetchedAt": "2026-12-01T21:33:23.180Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2690,10 +3030,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Shiver_Male",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Shiver_Male&oldid=23847",
-        "revisionId": 23847,
-        "revisionTimestamp": "2026-09-20T19:23:00Z",
-        "fetchedAt": "2026-09-21T09:06:40.607Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Shiver_Male&oldid=31214",
+        "revisionId": 31214,
+        "revisionTimestamp": "2026-12-01T19:38:53Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2731,10 +3071,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Silver",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Silver&oldid=25532",
-        "revisionId": 25532,
-        "revisionTimestamp": "2026-10-20T13:25:25Z",
-        "fetchedAt": "2026-10-20T16:13:29.855Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Silver&oldid=31257",
+        "revisionId": 31257,
+        "revisionTimestamp": "2026-12-01T20:03:56Z",
+        "fetchedAt": "2026-12-01T21:33:22.446Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2744,11 +3084,15 @@
         "source": "Silver Node, Silver Deposit",
         "group": "Raw Materials",
         "biomes": [
-          "Plateaus",
-          "Necrolei Hills",
-          "Graveyard",
+          "Collection Zone",
           "Dolerite Spires",
-          "Silver Mines"
+          "Graveyard",
+          "Great Jaw Farms",
+          "Necrolei Hills",
+          "Plateaus",
+          "Root Canyon",
+          "Tar Flats",
+          "Tar Trenches"
         ]
       },
       "media": {
@@ -2772,10 +3116,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Silver_Ingot",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Silver_Ingot&oldid=20240",
-        "revisionId": 20240,
-        "revisionTimestamp": "2026-08-12T12:08:57Z",
-        "fetchedAt": "2026-08-15T17:52:33.496Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Silver_Ingot&oldid=30094",
+        "revisionId": 30094,
+        "revisionTimestamp": "2026-12-01T15:52:40Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2783,7 +3127,7 @@
       },
       "facts": {
         "source": "Crafting",
-        "group": "Ingots",
+        "group": "Processed Materials",
         "biomes": []
       },
       "media": {
@@ -2792,6 +3136,47 @@
         "filePage": "https://wiki.subnautica.com/sn2/File:Silver_Ingot.png",
         "width": 256,
         "height": 256
+      }
+    },
+    {
+      "id": "snorkelback",
+      "title": "Snorkelback",
+      "kind": "creatures",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Foragers",
+        "Needs In-Game Screenshots",
+        "Passive"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Snorkelback",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Snorkelback&oldid=30243",
+        "revisionId": 30243,
+        "revisionTimestamp": "2026-12-01T16:35:57Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "attitude": "Passive",
+        "type": "Mobile",
+        "group": "Foragers",
+        "species": "",
+        "nutrition": "",
+        "biomes": [
+          "Overgrown Ruins"
+        ]
+      },
+      "media": {
+        "fileName": "Snorkelback render.png",
+        "url": "https://wiki.subnautica.com/sn2/images/thumb/Snorkelback_render.png/720px-Snorkelback_render.png?c3125",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Snorkelback_render.png",
+        "width": 720,
+        "height": 720
       }
     },
     {
@@ -2881,10 +3266,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Strontium",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Strontium&oldid=21428",
-        "revisionId": 21428,
-        "revisionTimestamp": "2026-08-19T17:59:29Z",
-        "fetchedAt": "2026-08-24T17:09:26.568Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Strontium&oldid=31346",
+        "revisionId": 31346,
+        "revisionTimestamp": "2026-12-01T21:12:54Z",
+        "fetchedAt": "2026-12-01T21:33:22.448Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2892,7 +3277,7 @@
       },
       "facts": {
         "source": "Crafting",
-        "group": "Ingots",
+        "group": "Processed Materials",
         "biomes": []
       },
       "media": {
@@ -2919,10 +3304,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Sulfur",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Sulfur&oldid=25093",
-        "revisionId": 25093,
-        "revisionTimestamp": "2026-10-14T13:15:16Z",
-        "fetchedAt": "2026-10-15T08:26:12.933Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Sulfur&oldid=30139",
+        "revisionId": 30139,
+        "revisionTimestamp": "2026-12-01T16:14:11Z",
+        "fetchedAt": "2026-12-01T21:33:22.446Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2932,7 +3317,11 @@
         "source": "Sulfur Deposit",
         "group": "Raw Materials",
         "biomes": [
-          "Graveyard"
+          "Graveyard",
+          "Karakorum Metal Farms",
+          "Root Canyon",
+          "Tar Flats",
+          "Tar Trenches"
         ]
       },
       "media": {
@@ -2958,10 +3347,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Surge_Jelly",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Surge_Jelly&oldid=25991",
-        "revisionId": 25991,
-        "revisionTimestamp": "2026-10-27T09:20:45Z",
-        "fetchedAt": "2026-10-31T16:54:48.116Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Surge_Jelly&oldid=31335",
+        "revisionId": 31335,
+        "revisionTimestamp": "2026-12-01T21:08:35Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2974,7 +3363,8 @@
         "species": "Staurobrachia capacitor “Pole-arms capacitor”",
         "nutrition": "",
         "biomes": [
-          "Dolerite Spires"
+          "Dolerite Spires",
+          "Root Canyon"
         ]
       },
       "media": {
@@ -3000,10 +3390,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tadpole",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole&oldid=28449",
-        "revisionId": 28449,
-        "revisionTimestamp": "2026-11-26T19:44:46Z",
-        "fetchedAt": "2026-11-27T12:46:04.692Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole&oldid=31298",
+        "revisionId": 31298,
+        "revisionTimestamp": "2026-12-01T20:31:12Z",
+        "fetchedAt": "2026-12-01T21:33:23.635Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3037,10 +3427,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tadpole_Haul_Chassis",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Haul_Chassis&oldid=24355",
-        "revisionId": 24355,
-        "revisionTimestamp": "2026-10-06T01:10:58Z",
-        "fetchedAt": "2026-10-10T06:00:03.495Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Haul_Chassis&oldid=29925",
+        "revisionId": 29925,
+        "revisionTimestamp": "2026-11-30T22:59:27Z",
+        "fetchedAt": "2026-12-01T21:33:23.635Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3074,10 +3464,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tadpole_Scout_Ray_Chassis",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Scout_Ray_Chassis&oldid=27484",
-        "revisionId": 27484,
-        "revisionTimestamp": "2026-11-04T00:24:55Z",
-        "fetchedAt": "2026-11-08T15:07:32.324Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Scout_Ray_Chassis&oldid=29926",
+        "revisionId": 29926,
+        "revisionTimestamp": "2026-11-30T22:59:58Z",
+        "fetchedAt": "2026-12-01T21:33:23.635Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3099,22 +3489,111 @@
       }
     },
     {
+      "id": "tar-crab",
+      "title": "Tar Crab",
+      "kind": "creatures",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Bioscannables",
+        "Foragers",
+        "Passive",
+        "Scannables"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Tar_Crab",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tar_Crab&oldid=30252",
+        "revisionId": 30252,
+        "revisionTimestamp": "2026-12-01T16:36:26Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "attitude": "Passive",
+        "type": "Mobile",
+        "group": "Foragers",
+        "species": "Ostrakonskelos anaktoraphore \"Hard-Legged Palace-Bearer\"",
+        "nutrition": "",
+        "biomes": [
+          "Great Jaw Farms",
+          "Tar Flats"
+        ]
+      },
+      "media": {
+        "fileName": "Tar Crab render.png",
+        "url": "https://wiki.subnautica.com/sn2/images/thumb/Tar_Crab_render.png/720px-Tar_Crab_render.png?451a0",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Tar_Crab_render.png",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "id": "tar-eel",
+      "title": "Tar Eel",
+      "kind": "creatures",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Aggressive",
+        "Bioscannables",
+        "Incomplete references",
+        "Needs In-Game Screenshots",
+        "Predators",
+        "Scannables"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Tar_Eel",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tar_Eel&oldid=30254",
+        "revisionId": 30254,
+        "revisionTimestamp": "2026-12-01T16:36:33Z",
+        "fetchedAt": "2026-12-01T21:33:23.183Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "attitude": "Aggressive",
+        "type": "Mobile",
+        "group": "Predators",
+        "species": "",
+        "nutrition": "",
+        "biomes": [
+          "Collection Zone",
+          "Great Jaw Farms",
+          "Tar Flats",
+          "Tar Trenches"
+        ]
+      },
+      "media": {
+        "fileName": "Tar Eel render.png",
+        "url": "https://wiki.subnautica.com/sn2/images/thumb/Tar_Eel_render.png/720px-Tar_Eel_render.png?49d01",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Tar_Eel_render.png",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
       "id": "tar-flats",
       "title": "Tar Flats",
       "kind": "biomes",
       "status": "wiki-backed",
       "exclusionReasons": [],
       "categories": [
-        "Experimental content",
         "Tar Delta biomes"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tar_Flats",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tar_Flats&oldid=28301",
-        "revisionId": 28301,
-        "revisionTimestamp": "2026-11-24T01:27:38Z",
-        "fetchedAt": "2026-11-24T02:41:44.918Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tar_Flats&oldid=31002",
+        "revisionId": 31002,
+        "revisionTimestamp": "2026-12-01T17:12:13Z",
+        "fetchedAt": "2026-12-01T21:33:24.751Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3138,22 +3617,62 @@
       }
     },
     {
+      "id": "tar-graphene",
+      "title": "Tar Graphene",
+      "kind": "resources",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Raw Materials",
+        "Scannables"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Tar_Graphene",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tar_Graphene&oldid=30257",
+        "revisionId": 30257,
+        "revisionTimestamp": "2026-12-01T16:36:43Z",
+        "fetchedAt": "2026-12-01T21:33:22.449Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "source": "Tar Graphene Deposit",
+        "group": "Raw Materials",
+        "biomes": [
+          "Collection Zone",
+          "Great Jaw Farms",
+          "Homestead Ruins",
+          "Tar Flats",
+          "Tar Trenches"
+        ]
+      },
+      "media": {
+        "fileName": "Tar Graphene.png",
+        "url": "https://wiki.subnautica.com/sn2/images/Tar_Graphene.png?b8b2d",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Tar_Graphene.png",
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
       "id": "tar-trenches",
       "title": "Tar Trenches",
       "kind": "biomes",
       "status": "wiki-backed",
       "exclusionReasons": [],
       "categories": [
-        "Experimental content",
         "Tar Delta biomes"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tar_Trenches",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tar_Trenches&oldid=28313",
-        "revisionId": 28313,
-        "revisionTimestamp": "2026-11-24T02:04:26Z",
-        "fetchedAt": "2026-11-24T02:41:44.918Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tar_Trenches&oldid=31004",
+        "revisionId": 31004,
+        "revisionTimestamp": "2026-12-01T17:12:28Z",
+        "fetchedAt": "2026-12-01T21:33:24.751Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3186,10 +3705,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Titanium",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Titanium&oldid=28091",
-        "revisionId": 28091,
-        "revisionTimestamp": "2026-11-16T23:11:52Z",
-        "fetchedAt": "2026-11-17T12:05:09.532Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Titanium&oldid=29647",
+        "revisionId": 29647,
+        "revisionTimestamp": "2026-11-30T21:27:05Z",
+        "fetchedAt": "2026-12-01T21:33:22.449Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3223,10 +3742,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Titanium_Ingot",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Titanium_Ingot&oldid=23390",
-        "revisionId": 23390,
-        "revisionTimestamp": "2026-09-14T18:47:03Z",
-        "fetchedAt": "2026-09-15T08:47:52.989Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Titanium_Ingot&oldid=30092",
+        "revisionId": 30092,
+        "revisionTimestamp": "2026-12-01T15:52:03Z",
+        "fetchedAt": "2026-12-01T21:33:22.449Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3234,7 +3753,7 @@
       },
       "facts": {
         "source": "Crafting",
-        "group": "Ingots",
+        "group": "Processed Materials",
         "biomes": []
       },
       "media": {
@@ -3243,6 +3762,49 @@
         "filePage": "https://wiki.subnautica.com/sn2/File:Titanium_Ingot.png",
         "width": 256,
         "height": 256
+      }
+    },
+    {
+      "id": "trench-lantern",
+      "title": "Trench Lantern",
+      "kind": "creatures",
+      "status": "wiki-backed",
+      "exclusionReasons": [],
+      "categories": [
+        "Bioscannables",
+        "Foragers",
+        "Passive",
+        "Scannables"
+      ],
+      "source": {
+        "type": "official-community-wiki",
+        "pageUrl": "https://wiki.subnautica.com/sn2/Trench_Lantern",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Trench_Lantern&oldid=30260",
+        "revisionId": 30260,
+        "revisionTimestamp": "2026-12-01T16:36:57Z",
+        "fetchedAt": "2026-12-01T21:33:23.185Z",
+        "license": {
+          "name": "CC BY-NC-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        }
+      },
+      "facts": {
+        "attitude": "Passive",
+        "type": "Mobile",
+        "group": "Foragers",
+        "species": "",
+        "nutrition": "",
+        "biomes": [
+          "Great Jaw Farms",
+          "Tar Trenches"
+        ]
+      },
+      "media": {
+        "fileName": "Trench Lantern render.png",
+        "url": "https://wiki.subnautica.com/sn2/images/thumb/Trench_Lantern_render.png/720px-Trench_Lantern_render.png?9c9ef",
+        "filePage": "https://wiki.subnautica.com/sn2/File:Trench_Lantern_render.png",
+        "width": 720,
+        "height": 720
       }
     },
     {
@@ -3260,10 +3822,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Troilite",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Troilite&oldid=27814",
-        "revisionId": 27814,
-        "revisionTimestamp": "2026-11-06T22:12:01Z",
-        "fetchedAt": "2026-11-08T15:07:30.496Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Troilite&oldid=31329",
+        "revisionId": 31329,
+        "revisionTimestamp": "2026-12-01T21:04:43Z",
+        "fetchedAt": "2026-12-01T21:33:22.449Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3273,7 +3835,11 @@
         "source": "Mineralized Clinker",
         "group": "Raw Materials",
         "biomes": [
-          "Karakorum Metal Farms"
+          "Collection Zone",
+          "Great Jaw Farms",
+          "Homestead Ruins",
+          "Karakorum Metal Farms",
+          "Tar Flats"
         ]
       },
       "media": {
@@ -3299,10 +3865,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Twin_Sitaray",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Twin_Sitaray&oldid=25997",
-        "revisionId": 25997,
-        "revisionTimestamp": "2026-10-27T09:23:24Z",
-        "fetchedAt": "2026-10-31T16:54:48.116Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Twin_Sitaray&oldid=30128",
+        "revisionId": 30128,
+        "revisionTimestamp": "2026-12-01T16:09:04Z",
+        "fetchedAt": "2026-12-01T21:33:23.185Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3315,6 +3881,7 @@
         "species": "Sitaroid gemini \"sitar-like twins\"",
         "nutrition": "",
         "biomes": [
+          "Homestead Ruins",
           "Karakorum Metal Farms",
           "Root Canyon"
         ]
@@ -3415,10 +3982,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Water_Slug",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Water_Slug&oldid=27296",
-        "revisionId": 27296,
-        "revisionTimestamp": "2026-11-02T17:33:35Z",
-        "fetchedAt": "2026-11-08T15:07:31.548Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Water_Slug&oldid=29572",
+        "revisionId": 29572,
+        "revisionTimestamp": "2026-11-30T20:33:47Z",
+        "fetchedAt": "2026-12-01T21:33:23.185Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3457,10 +4024,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Waxmoon",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Waxmoon&oldid=27483",
-        "revisionId": 27483,
-        "revisionTimestamp": "2026-11-04T00:10:52Z",
-        "fetchedAt": "2026-11-08T15:07:31.550Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Waxmoon&oldid=30023",
+        "revisionId": 30023,
+        "revisionTimestamp": "2026-12-01T01:36:17Z",
+        "fetchedAt": "2026-12-01T21:33:23.185Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-29T12:11:55.332Z",
+  "generatedAt": "2026-12-01T21:33:26.081Z",
   "category": "Story",
   "license": {
     "name": "CC BY-NC-SA 3.0",
@@ -58,9 +58,9 @@
     },
     {
       "title": "Kurul Level Access Key",
-      "revisionId": 19125,
-      "revisionTimestamp": "2026-07-22T21:01:31Z",
-      "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Kurul_Level_Access_Key&oldid=19125",
+      "revisionId": 31220,
+      "revisionTimestamp": "2026-12-01T19:45:16Z",
+      "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Kurul_Level_Access_Key&oldid=31220",
       "sections": []
     },
     {
@@ -93,9 +93,9 @@
     },
     {
       "title": "Proteavirus",
-      "revisionId": 23629,
-      "revisionTimestamp": "2026-09-16T11:13:03Z",
-      "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Proteavirus&oldid=23629",
+      "revisionId": 31139,
+      "revisionTimestamp": "2026-12-01T19:01:58Z",
+      "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Proteavirus&oldid=31139",
       "sections": []
     },
     {
@@ -118,6 +118,13 @@
       ]
     },
     {
+      "title": "Tailings",
+      "revisionId": 30108,
+      "revisionTimestamp": "2026-12-01T16:03:29Z",
+      "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tailings&oldid=30108",
+      "sections": []
+    },
+    {
       "title": "The Charter",
       "revisionId": 27879,
       "revisionTimestamp": "2026-11-08T17:40:44Z",
@@ -136,6 +143,13 @@
       "revisionId": 27495,
       "revisionTimestamp": "2026-11-04T14:05:41Z",
       "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=The_Expansion&oldid=27495",
+      "sections": []
+    },
+    {
+      "title": "Timeline",
+      "revisionId": 31304,
+      "revisionTimestamp": "2026-12-01T20:34:05Z",
+      "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Timeline&oldid=31304",
       "sections": []
     },
     {

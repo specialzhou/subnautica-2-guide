@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-30T13:59:14.751Z",
-  "missingCount": 20,
+  "generatedAt": "2026-12-01T21:33:28.300Z",
+  "missingCount": 34,
   "items": [
     {
       "english": "Alterra Rug",
@@ -19,6 +19,20 @@
     },
     {
       "english": "Axum Crate",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
+      "english": "Axum Trash Can",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
+      "english": "Caustic Lye",
       "missingLocales": [
         "zh-cn",
         "ru"
@@ -46,6 +60,13 @@
       ]
     },
     {
+      "english": "Cradle Rootstar",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
       "english": "EMT Tool",
       "missingLocales": [
         "zh-cn",
@@ -67,6 +88,13 @@
       ]
     },
     {
+      "english": "Hydraulic Bulb",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
       "english": "Intermediary Basin",
       "missingLocales": [
         "zh-cn",
@@ -74,7 +102,21 @@
       ]
     },
     {
+      "english": "Jellyfish B",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
       "english": "Leapfrog Pistons",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
+      "english": "Methane Clathrate",
       "missingLocales": [
         "zh-cn",
         "ru"
@@ -116,6 +158,34 @@
       ]
     },
     {
+      "english": "Raythorn",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
+      "english": "Rift Jelly",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
+      "english": "Sea Olive",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
+      "english": "Snorkelback",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
       "english": "Tadpole Rug",
       "missingLocales": [
         "zh-cn",
@@ -130,6 +200,13 @@
       ]
     },
     {
+      "english": "Tar Crab",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
       "english": "Tar Flats",
       "missingLocales": [
         "zh-cn",
@@ -137,7 +214,28 @@
       ]
     },
     {
+      "english": "Tar Graphene",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
       "english": "Tar Trenches",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
+      "english": "Trash Can",
+      "missingLocales": [
+        "zh-cn",
+        "ru"
+      ]
+    },
+    {
+      "english": "Trench Lantern",
       "missingLocales": [
         "zh-cn",
         "ru"

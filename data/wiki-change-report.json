@@ -1,265 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "detectedAt": "2026-12-01T21:33:18.655Z",
+  "detectedAt": "2026-12-03T02:39:49.810Z",
   "changes": [
-    {
-      "id": "acid-raion",
-      "title": "Acid Raion",
-      "change": "updated",
-      "previousRevisionId": 28034,
-      "revisionId": 31058,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "air-bladder",
-      "title": "Air Bladder",
-      "change": "updated",
-      "previousRevisionId": 25226,
-      "revisionId": 31292,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "alterra-rug",
-      "title": "Alterra Rug",
-      "change": "updated",
-      "previousRevisionId": 26618,
-      "revisionId": 30150,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "atacamite",
-      "title": "Atacamite",
-      "change": "updated",
-      "previousRevisionId": 24928,
-      "revisionId": 30129,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "axum-barrel",
-      "title": "Axum Barrel",
-      "change": "updated",
-      "previousRevisionId": 28261,
-      "revisionId": 30155,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "axum-crate",
-      "title": "Axum Crate",
-      "change": "updated",
-      "previousRevisionId": 28274,
-      "revisionId": 30159,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "axum-ingot",
-      "title": "Axum Ingot",
-      "change": "updated",
-      "previousRevisionId": 25626,
-      "revisionId": 30099,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "axum-trash-can",
-      "title": "Axum Trash Can",
-      "change": "added",
-      "previousRevisionId": null,
-      "revisionId": 31312,
-      "previousStatus": null,
-      "status": "wiki-backed"
-    },
-    {
-      "id": "basic-fins",
-      "title": "Basic Fins",
-      "change": "updated",
-      "previousRevisionId": 24560,
-      "revisionId": 31320,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "basic-first-aid-kit",
-      "title": "Basic First Aid Kit",
-      "change": "updated",
-      "previousRevisionId": 27306,
-      "revisionId": 30038,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "battery-terminal",
-      "title": "Battery Terminal",
-      "change": "updated",
-      "previousRevisionId": 24363,
-      "revisionId": 29589,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "beacon",
-      "title": "Beacon",
-      "change": "updated",
-      "previousRevisionId": 28108,
-      "revisionId": 29906,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "biobed",
-      "title": "Biobed",
-      "change": "updated",
-      "previousRevisionId": 26029,
-      "revisionId": 29588,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "biofuel-block",
-      "title": "Biofuel Block",
-      "change": "updated",
-      "previousRevisionId": 27335,
-      "revisionId": 30100,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "biolab",
-      "title": "Biolab",
-      "change": "updated",
-      "previousRevisionId": 24642,
-      "revisionId": 29590,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "bioreactor",
-      "title": "Bioreactor",
-      "change": "updated",
-      "previousRevisionId": 27381,
-      "revisionId": 30034,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "bioscanner",
-      "title": "Bioscanner",
-      "change": "updated",
-      "previousRevisionId": 25517,
-      "revisionId": 31347,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
     {
       "id": "celestine",
       "title": "Celestine",
       "change": "updated",
-      "previousRevisionId": 27084,
-      "revisionId": 31323,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "cherimoya-rotsac",
-      "title": "Cherimoya Rotsac",
-      "change": "updated",
-      "previousRevisionId": 27287,
-      "revisionId": 29965,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "coat-rack",
-      "title": "Coat Rack",
-      "change": "updated",
-      "previousRevisionId": 26642,
-      "revisionId": 30174,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "conduit-crystal",
-      "title": "Conduit Crystal",
-      "change": "updated",
-      "previousRevisionId": 24909,
-      "revisionId": 31324,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "cooked-sea-olive",
-      "title": "Cooked Sea Olive",
-      "change": "updated",
-      "previousRevisionId": 27336,
-      "revisionId": 30187,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "copper",
-      "title": "Copper",
-      "change": "updated",
-      "previousRevisionId": 24393,
-      "revisionId": 30133,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "copper-ingot",
-      "title": "Copper Ingot",
-      "change": "updated",
-      "previousRevisionId": 20239,
-      "revisionId": 30093,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "corridor",
-      "title": "Corridor",
-      "change": "updated",
-      "previousRevisionId": 25235,
-      "revisionId": 29593,
+      "previousRevisionId": 31323,
+      "revisionId": 31501,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
     {
       "id": "cradle-rootstar",
       "title": "Cradle Rootstar",
-      "change": "added",
-      "previousRevisionId": null,
-      "revisionId": 31216,
-      "previousStatus": null,
-      "status": "wiki-backed"
-    },
-    {
-      "id": "creature-enamel",
-      "title": "Creature Enamel",
       "change": "updated",
-      "previousRevisionId": 24398,
-      "revisionId": 31250,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "distraction-flare",
-      "title": "Distraction Flare",
-      "change": "updated",
-      "previousRevisionId": 27087,
-      "revisionId": 29911,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "dive-elevator",
-      "title": "Dive Elevator",
-      "change": "updated",
-      "previousRevisionId": 28538,
-      "revisionId": 29584,
+      "previousRevisionId": 31216,
+      "revisionId": 31448,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -267,26 +24,8 @@
       "id": "emt-tool",
       "title": "EMT Tool",
       "change": "updated",
-      "previousRevisionId": 28540,
-      "revisionId": 30195,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "enameled-glass",
-      "title": "Enameled Glass",
-      "change": "updated",
-      "previousRevisionId": 23507,
-      "revisionId": 31337,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "exterior-wall-light",
-      "title": "Exterior Wall Light",
-      "change": "updated",
-      "previousRevisionId": 27078,
-      "revisionId": 29644,
+      "previousRevisionId": 30195,
+      "revisionId": 31390,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -294,71 +33,17 @@
       "id": "fabricator",
       "title": "Fabricator",
       "change": "updated",
-      "previousRevisionId": 27422,
-      "revisionId": 29595,
+      "previousRevisionId": 29595,
+      "revisionId": 31369,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
     {
-      "id": "feedback-resonator",
-      "title": "Feedback Resonator",
+      "id": "growbed",
+      "title": "Growbed",
       "change": "updated",
-      "previousRevisionId": 24356,
-      "revisionId": 31331,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "flashlight",
-      "title": "Flashlight",
-      "change": "updated",
-      "previousRevisionId": 26008,
-      "revisionId": 29913,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "freesia-flower",
-      "title": "Freesia Flower",
-      "change": "updated",
-      "previousRevisionId": 23752,
-      "revisionId": 30115,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "germanium-ingot",
-      "title": "Germanium Ingot",
-      "change": "updated",
-      "previousRevisionId": 21471,
-      "revisionId": 31326,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "gold",
-      "title": "Gold",
-      "change": "updated",
-      "previousRevisionId": 24924,
-      "revisionId": 31253,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "gold-ingot",
-      "title": "Gold Ingot",
-      "change": "updated",
-      "previousRevisionId": 22286,
-      "revisionId": 31338,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "graphene-ingot",
-      "title": "Graphene Ingot",
-      "change": "updated",
-      "previousRevisionId": 27482,
-      "revisionId": 30199,
+      "previousRevisionId": 25893,
+      "revisionId": 31443,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -366,116 +51,8 @@
       "id": "habitat-builder",
       "title": "Habitat Builder",
       "change": "updated",
-      "previousRevisionId": 28132,
-      "revisionId": 31293,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "hatch",
-      "title": "Hatch",
-      "change": "updated",
-      "previousRevisionId": 24699,
-      "revisionId": 29596,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "high-capacity-air-tank",
-      "title": "High Capacity Air Tank",
-      "change": "updated",
-      "previousRevisionId": 28124,
-      "revisionId": 31163,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "hydroelectric-turbine",
-      "title": "Hydroelectric Turbine",
-      "change": "updated",
-      "previousRevisionId": 24362,
-      "revisionId": 30035,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "improved-fins",
-      "title": "Improved Fins",
-      "change": "updated",
-      "previousRevisionId": 24574,
-      "revisionId": 30956,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "interior-door",
-      "title": "Interior Door",
-      "change": "updated",
-      "previousRevisionId": 24899,
-      "revisionId": 29606,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "interior-wall",
-      "title": "Interior Wall",
-      "change": "updated",
-      "previousRevisionId": 27047,
-      "revisionId": 29608,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "keep-calm-poster",
-      "title": "Keep Calm Poster",
-      "change": "updated",
-      "previousRevisionId": 24940,
-      "revisionId": 29610,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "lead",
-      "title": "Lead",
-      "change": "updated",
-      "previousRevisionId": 24378,
-      "revisionId": 30135,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "lithium",
-      "title": "Lithium",
-      "change": "updated",
-      "previousRevisionId": 23797,
-      "revisionId": 30136,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "macaron-sponge",
-      "title": "Macaron Sponge",
-      "change": "updated",
-      "previousRevisionId": 25091,
-      "revisionId": 29837,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "metal-farm",
-      "title": "Metal Farm",
-      "change": "updated",
-      "previousRevisionId": 24397,
-      "revisionId": 29850,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "mimic-pylon",
-      "title": "Mimic Pylon",
-      "change": "updated",
-      "previousRevisionId": 28524,
-      "revisionId": 29778,
+      "previousRevisionId": 31293,
+      "revisionId": 31373,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -483,134 +60,8 @@
       "id": "modification-station",
       "title": "Modification Station",
       "change": "updated",
-      "previousRevisionId": 25614,
-      "revisionId": 31343,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "molten-reactor",
-      "title": "Molten Reactor",
-      "change": "updated",
-      "previousRevisionId": 28293,
-      "revisionId": 30217,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "molten-reactor-fuel-cell",
-      "title": "Molten Reactor Fuel Cell",
-      "change": "updated",
-      "previousRevisionId": 28285,
-      "revisionId": 30218,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "moonpool",
-      "title": "Moonpool",
-      "change": "updated",
-      "previousRevisionId": 26870,
-      "revisionId": 29613,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "noa-terminal",
-      "title": "NoA Terminal",
-      "change": "updated",
-      "previousRevisionId": 24414,
-      "revisionId": 30031,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "pent",
-      "title": "Pent",
-      "change": "updated",
-      "previousRevisionId": 27299,
-      "revisionId": 29740,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "pioneer-hull-plate",
-      "title": "Pioneer Hull Plate",
-      "change": "updated",
-      "previousRevisionId": 29466,
-      "revisionId": 29598,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "plasteel-ingot",
-      "title": "Plasteel Ingot",
-      "change": "updated",
-      "previousRevisionId": 23459,
-      "revisionId": 31255,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "pool-table",
-      "title": "Pool Table",
-      "change": "updated",
-      "previousRevisionId": 27451,
-      "revisionId": 30227,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "portable-locker",
-      "title": "Portable Locker",
-      "change": "updated",
-      "previousRevisionId": 24803,
-      "revisionId": 29908,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "portable-oxygen-generator",
-      "title": "Portable Oxygen Generator",
-      "change": "updated",
-      "previousRevisionId": 25891,
-      "revisionId": 29664,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "power-cell-terminal",
-      "title": "Power Cell Terminal",
-      "change": "updated",
-      "previousRevisionId": 24712,
-      "revisionId": 29616,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "power-plant-turbine",
-      "title": "Power Plant Turbine",
-      "change": "updated",
-      "previousRevisionId": 25664,
-      "revisionId": 31290,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "power-storage",
-      "title": "Power Storage",
-      "change": "updated",
-      "previousRevisionId": 24713,
-      "revisionId": 30962,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "power-transmitter",
-      "title": "Power Transmitter",
-      "change": "updated",
-      "previousRevisionId": 24807,
-      "revisionId": 29617,
+      "previousRevisionId": 31343,
+      "revisionId": 31374,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -618,278 +69,8 @@
       "id": "processor",
       "title": "Processor",
       "change": "updated",
-      "previousRevisionId": 24904,
-      "revisionId": 30021,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "quartz",
-      "title": "Quartz",
-      "change": "updated",
-      "previousRevisionId": 24409,
-      "revisionId": 31327,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "radiothermal-generator",
-      "title": "Radiothermal Generator",
-      "change": "updated",
-      "previousRevisionId": 28276,
-      "revisionId": 30231,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "reaper-leviathan",
-      "title": "Reaper Leviathan",
-      "change": "updated",
-      "previousRevisionId": 27953,
-      "revisionId": 29620,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "rebreather",
-      "title": "Rebreather",
-      "change": "updated",
-      "previousRevisionId": 24913,
-      "revisionId": 30039,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "repair-tool",
-      "title": "Repair Tool",
-      "change": "updated",
-      "previousRevisionId": 24349,
-      "revisionId": 31330,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "resource-crusher",
-      "title": "Resource Crusher",
-      "change": "updated",
-      "previousRevisionId": 27251,
-      "revisionId": 30234,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "roof-antenna",
-      "title": "Roof Antenna",
-      "change": "updated",
-      "previousRevisionId": 26878,
-      "revisionId": 29622,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "roof-antenna-large",
-      "title": "Roof Antenna Large",
-      "change": "updated",
-      "previousRevisionId": 24925,
-      "revisionId": 29623,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "roof-cylinder",
-      "title": "Roof Cylinder",
-      "change": "updated",
-      "previousRevisionId": 26880,
-      "revisionId": 29624,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "roof-listening-dish",
-      "title": "Roof Listening Dish",
-      "change": "updated",
-      "previousRevisionId": 24368,
-      "revisionId": 29625,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "roof-panel-large",
-      "title": "Roof Panel Large",
-      "change": "updated",
-      "previousRevisionId": 24917,
-      "revisionId": 29626,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "roof-pump",
-      "title": "Roof Pump",
-      "change": "updated",
-      "previousRevisionId": 26841,
-      "revisionId": 29627,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "roof-pump-double",
-      "title": "Roof Pump Double",
-      "change": "updated",
-      "previousRevisionId": 24401,
-      "revisionId": 29628,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "room",
-      "title": "Room",
-      "change": "updated",
-      "previousRevisionId": 26872,
-      "revisionId": 29629,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "round-room",
-      "title": "Round Room",
-      "change": "updated",
-      "previousRevisionId": 28652,
-      "revisionId": 30240,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "salt",
-      "title": "Salt",
-      "change": "updated",
-      "previousRevisionId": 24352,
-      "revisionId": 30137,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "scanner",
-      "title": "Scanner",
-      "change": "updated",
-      "previousRevisionId": 24468,
-      "revisionId": 30022,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "scanner-station",
-      "title": "Scanner Station",
-      "change": "updated",
-      "previousRevisionId": 26888,
-      "revisionId": 30032,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "seamoth-model",
-      "title": "Seamoth Model",
-      "change": "updated",
-      "previousRevisionId": 29467,
-      "revisionId": 29631,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "silver",
-      "title": "Silver",
-      "change": "updated",
-      "previousRevisionId": 25532,
-      "revisionId": 31257,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "silver-ingot",
-      "title": "Silver Ingot",
-      "change": "updated",
-      "previousRevisionId": 20240,
-      "revisionId": 30094,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "single-bed",
-      "title": "Single Bed",
-      "change": "updated",
-      "previousRevisionId": 28556,
-      "revisionId": 29633,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "small-ceiling-light",
-      "title": "Small Ceiling Light",
-      "change": "updated",
-      "previousRevisionId": 24927,
-      "revisionId": 29592,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "solar-panel",
-      "title": "Solar Panel",
-      "change": "updated",
-      "previousRevisionId": 24723,
-      "revisionId": 29635,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "sonic-resonator",
-      "title": "Sonic Resonator",
-      "change": "updated",
-      "previousRevisionId": 24354,
-      "revisionId": 29919,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "spotlight",
-      "title": "Spotlight",
-      "change": "updated",
-      "previousRevisionId": 27079,
-      "revisionId": 29637,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "strike-armor",
-      "title": "Strike Armor",
-      "change": "updated",
-      "previousRevisionId": 26884,
-      "revisionId": 31321,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "strontium",
-      "title": "Strontium",
-      "change": "updated",
-      "previousRevisionId": 21428,
-      "revisionId": 31346,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "sulfur",
-      "title": "Sulfur",
-      "change": "updated",
-      "previousRevisionId": 25093,
-      "revisionId": 30139,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "survival-multitool",
-      "title": "Survival Multitool",
-      "change": "updated",
-      "previousRevisionId": 27945,
-      "revisionId": 29922,
+      "previousRevisionId": 30021,
+      "revisionId": 31371,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -897,17 +78,8 @@
       "id": "tadpole",
       "title": "Tadpole",
       "change": "updated",
-      "previousRevisionId": 28449,
-      "revisionId": 31298,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "tadpole-depth-module-mk-2",
-      "title": "Tadpole Depth Module Mk. 2",
-      "change": "updated",
-      "previousRevisionId": 26840,
-      "revisionId": 31348,
+      "previousRevisionId": 31298,
+      "revisionId": 31401,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -915,17 +87,8 @@
       "id": "tadpole-haul-chassis",
       "title": "Tadpole Haul Chassis",
       "change": "updated",
-      "previousRevisionId": 24355,
-      "revisionId": 29925,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "tadpole-rug",
-      "title": "Tadpole Rug",
-      "change": "updated",
-      "previousRevisionId": 26620,
-      "revisionId": 30248,
+      "previousRevisionId": 29925,
+      "revisionId": 31485,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -933,62 +96,8 @@
       "id": "tadpole-scout-ray-chassis",
       "title": "Tadpole Scout Ray Chassis",
       "change": "updated",
-      "previousRevisionId": 27484,
-      "revisionId": 29926,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "tadpole-seafrog-chassis",
-      "title": "Tadpole Seafrog Chassis",
-      "change": "updated",
-      "previousRevisionId": 28441,
-      "revisionId": 31165,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "thermal-plant",
-      "title": "Thermal Plant",
-      "change": "updated",
-      "previousRevisionId": 28076,
-      "revisionId": 30036,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "titanium",
-      "title": "Titanium",
-      "change": "updated",
-      "previousRevisionId": 28091,
-      "revisionId": 29647,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "titanium-ingot",
-      "title": "Titanium Ingot",
-      "change": "updated",
-      "previousRevisionId": 23390,
-      "revisionId": 30092,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "trash-can",
-      "title": "Trash Can",
-      "change": "added",
-      "previousRevisionId": null,
-      "revisionId": 31319,
-      "previousStatus": null,
-      "status": "wiki-backed"
-    },
-    {
-      "id": "troilite",
-      "title": "Troilite",
-      "change": "updated",
-      "previousRevisionId": 27814,
-      "revisionId": 31329,
+      "previousRevisionId": 29926,
+      "revisionId": 31484,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
@@ -996,127 +105,10 @@
       "id": "ultra-high-capacity-air-tank",
       "title": "Ultra High Capacity Air Tank",
       "change": "updated",
-      "previousRevisionId": 28279,
-      "revisionId": 30264,
+      "previousRevisionId": 30264,
+      "revisionId": 31411,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
-    },
-    {
-      "id": "vehicle-fabricator",
-      "title": "Vehicle Fabricator",
-      "change": "updated",
-      "previousRevisionId": 28103,
-      "revisionId": 29641,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "wakemaker",
-      "title": "Wakemaker",
-      "change": "updated",
-      "previousRevisionId": 23044,
-      "revisionId": 29923,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "wall-locker",
-      "title": "Wall Locker",
-      "change": "updated",
-      "previousRevisionId": 24938,
-      "revisionId": 30020,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "wall-panel",
-      "title": "Wall Panel",
-      "change": "updated",
-      "previousRevisionId": 24731,
-      "revisionId": 29646,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "wall-unit-large",
-      "title": "Wall Unit Large",
-      "change": "updated",
-      "previousRevisionId": 27013,
-      "revisionId": 29649,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "wall-unit-small",
-      "title": "Wall Unit Small",
-      "change": "updated",
-      "previousRevisionId": 24370,
-      "revisionId": 29651,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "wall-vent",
-      "title": "Wall Vent",
-      "change": "updated",
-      "previousRevisionId": 24733,
-      "revisionId": 29652,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "wall-vent-large",
-      "title": "Wall Vent Large",
-      "change": "updated",
-      "previousRevisionId": 24930,
-      "revisionId": 29653,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "window",
-      "title": "Window",
-      "change": "updated",
-      "previousRevisionId": 24703,
-      "revisionId": 29654,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "work-light",
-      "title": "Work Light",
-      "change": "updated",
-      "previousRevisionId": 27971,
-      "revisionId": 29582,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "axum-trashcan",
-      "title": "Axum Trashcan",
-      "change": "removed",
-      "previousRevisionId": 25477,
-      "revisionId": null,
-      "previousStatus": "wiki-backed",
-      "status": null
-    },
-    {
-      "id": "cradle-shootroot",
-      "title": "Cradle Shootroot",
-      "change": "removed",
-      "previousRevisionId": 25092,
-      "revisionId": null,
-      "previousStatus": "wiki-backed",
-      "status": null
-    },
-    {
-      "id": "trashcan",
-      "title": "Trashcan",
-      "change": "removed",
-      "previousRevisionId": 24385,
-      "revisionId": null,
-      "previousStatus": "wiki-backed",
-      "status": null
     }
   ]
 }

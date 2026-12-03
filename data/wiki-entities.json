@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-01T21:33:21.614Z",
+  "generatedAt": "2026-12-03T02:39:52.405Z",
   "source": "https://wiki.subnautica.com/sn2/api.php",
   "license": {
     "name": "CC BY-NC-SA 3.0",
@@ -107,10 +107,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Axum_Bacterial_Culture",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Axum_Bacterial_Culture&oldid=31069",
-        "revisionId": 31069,
-        "revisionTimestamp": "2026-12-01T18:02:55Z",
-        "fetchedAt": "2026-12-01T21:33:22.448Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Axum_Bacterial_Culture&oldid=31496",
+        "revisionId": 31496,
+        "revisionTimestamp": "2026-12-02T18:53:59Z",
+        "fetchedAt": "2026-12-03T02:39:53.023Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -395,10 +395,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Celestine",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Celestine&oldid=31323",
-        "revisionId": 31323,
-        "revisionTimestamp": "2026-12-01T21:01:55Z",
-        "fetchedAt": "2026-12-01T21:33:22.447Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Celestine&oldid=31501",
+        "revisionId": 31501,
+        "revisionTimestamp": "2026-12-02T19:04:22Z",
+        "fetchedAt": "2026-12-03T02:39:53.021Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -514,16 +514,17 @@
       "categories": [
         "Aggressive",
         "Bioscannables",
+        "Incomplete articles",
         "Leviathans",
         "Scannables"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Collector_Leviathan",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Collector_Leviathan&oldid=29738",
-        "revisionId": 29738,
-        "revisionTimestamp": "2026-11-30T22:08:19Z",
-        "fetchedAt": "2026-12-01T21:33:23.181Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Collector_Leviathan&oldid=31514",
+        "revisionId": 31514,
+        "revisionTimestamp": "2026-12-02T20:25:37Z",
+        "fetchedAt": "2026-12-03T02:39:53.584Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -536,8 +537,12 @@
         "species": "Tyrannoteuthis phobocoeus “Tyrant Squid of Fearful Curiosity”",
         "nutrition": "",
         "biomes": [
+          "Collector Trove",
           "Karakorum Metal Farms",
-          "Intermediary Basin"
+          "Intermediary Basin",
+          "Collection Zone",
+          "Great Jaw Farms",
+          "Tar Trenches"
         ]
       },
       "media": {
@@ -687,10 +692,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Coral_Crab",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Coral_Crab&oldid=29963",
-        "revisionId": 29963,
-        "revisionTimestamp": "2026-11-30T23:32:17Z",
-        "fetchedAt": "2026-12-01T21:33:23.181Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Coral_Crab&oldid=31431",
+        "revisionId": 31431,
+        "revisionTimestamp": "2026-12-02T14:09:21Z",
+        "fetchedAt": "2026-12-03T02:39:53.584Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -887,10 +892,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Dolerite_Spires",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Dolerite_Spires&oldid=25833",
-        "revisionId": 25833,
-        "revisionTimestamp": "2026-10-25T19:08:51Z",
-        "fetchedAt": "2026-10-26T09:08:02.881Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Dolerite_Spires&oldid=31531",
+        "revisionId": 31531,
+        "revisionTimestamp": "2026-12-02T22:22:56Z",
+        "fetchedAt": "2026-12-03T02:39:54.645Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1449,10 +1454,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Hammerhead",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hammerhead&oldid=29885",
-        "revisionId": 29885,
-        "revisionTimestamp": "2026-11-30T22:49:10Z",
-        "fetchedAt": "2026-12-01T21:33:23.180Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hammerhead&oldid=31435",
+        "revisionId": 31435,
+        "revisionTimestamp": "2026-12-02T14:11:07Z",
+        "fetchedAt": "2026-12-03T02:39:53.582Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1616,10 +1621,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Hoverthorn",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hoverthorn&oldid=31212",
-        "revisionId": 31212,
-        "revisionTimestamp": "2026-12-01T19:36:34Z",
-        "fetchedAt": "2026-12-01T21:33:23.182Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Hoverthorn&oldid=31432",
+        "revisionId": 31432,
+        "revisionTimestamp": "2026-12-02T14:09:47Z",
+        "fetchedAt": "2026-12-03T02:39:53.584Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -1816,23 +1821,24 @@
         "Bioscannables",
         "Foragers",
         "Needs In-Game Screenshots",
+        "Passive",
         "Scannables",
         "Unofficially named content"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Jellyfish_B",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Jellyfish_B&oldid=30206",
-        "revisionId": 30206,
-        "revisionTimestamp": "2026-12-01T16:33:53Z",
-        "fetchedAt": "2026-12-01T21:33:23.184Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Jellyfish_B&oldid=31467",
+        "revisionId": 31467,
+        "revisionTimestamp": "2026-12-02T15:24:01Z",
+        "fetchedAt": "2026-12-03T02:39:53.586Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
         }
       },
       "facts": {
-        "attitude": "",
+        "attitude": "Passive",
         "type": "Mobile",
         "group": "Foragers",
         "species": "",
@@ -2340,10 +2346,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Nibbler_Mango",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Nibbler_Mango&oldid=31213",
-        "revisionId": 31213,
-        "revisionTimestamp": "2026-12-01T19:37:50Z",
-        "fetchedAt": "2026-12-01T21:33:23.181Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Nibbler_Mango&oldid=31428",
+        "revisionId": 31428,
+        "revisionTimestamp": "2026-12-02T14:07:44Z",
+        "fetchedAt": "2026-12-03T02:39:53.583Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -2697,22 +2703,23 @@
       "categories": [
         "Foragers",
         "Incomplete references",
-        "Needs In-Game Screenshots"
+        "Needs In-Game Screenshots",
+        "Passive"
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Rift_Jelly",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Rift_Jelly&oldid=30236",
-        "revisionId": 30236,
-        "revisionTimestamp": "2026-12-01T16:35:30Z",
-        "fetchedAt": "2026-12-01T21:33:23.184Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Rift_Jelly&oldid=31385",
+        "revisionId": 31385,
+        "revisionTimestamp": "2026-12-01T23:30:37Z",
+        "fetchedAt": "2026-12-03T02:39:53.586Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
         }
       },
       "facts": {
-        "attitude": "",
+        "attitude": "Passive",
         "type": "Mobile",
         "group": "Foragers",
         "species": "",
@@ -3347,10 +3354,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Surge_Jelly",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Surge_Jelly&oldid=31335",
-        "revisionId": 31335,
-        "revisionTimestamp": "2026-12-01T21:08:35Z",
-        "fetchedAt": "2026-12-01T21:33:23.183Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Surge_Jelly&oldid=31436",
+        "revisionId": 31436,
+        "revisionTimestamp": "2026-12-02T14:11:15Z",
+        "fetchedAt": "2026-12-03T02:39:53.584Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3390,10 +3397,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tadpole",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole&oldid=31298",
-        "revisionId": 31298,
-        "revisionTimestamp": "2026-12-01T20:31:12Z",
-        "fetchedAt": "2026-12-01T21:33:23.635Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole&oldid=31401",
+        "revisionId": 31401,
+        "revisionTimestamp": "2026-12-02T00:57:08Z",
+        "fetchedAt": "2026-12-03T02:39:53.871Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3427,10 +3434,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tadpole_Haul_Chassis",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Haul_Chassis&oldid=29925",
-        "revisionId": 29925,
-        "revisionTimestamp": "2026-11-30T22:59:27Z",
-        "fetchedAt": "2026-12-01T21:33:23.635Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Haul_Chassis&oldid=31485",
+        "revisionId": 31485,
+        "revisionTimestamp": "2026-12-02T18:35:07Z",
+        "fetchedAt": "2026-12-03T02:39:53.871Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3464,10 +3471,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tadpole_Scout_Ray_Chassis",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Scout_Ray_Chassis&oldid=29926",
-        "revisionId": 29926,
-        "revisionTimestamp": "2026-11-30T22:59:58Z",
-        "fetchedAt": "2026-12-01T21:33:23.635Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Scout_Ray_Chassis&oldid=31484",
+        "revisionId": 31484,
+        "revisionTimestamp": "2026-12-02T18:34:43Z",
+        "fetchedAt": "2026-12-03T02:39:53.871Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3982,10 +3989,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Water_Slug",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Water_Slug&oldid=29572",
-        "revisionId": 29572,
-        "revisionTimestamp": "2026-11-30T20:33:47Z",
-        "fetchedAt": "2026-12-01T21:33:23.185Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Water_Slug&oldid=31437",
+        "revisionId": 31437,
+        "revisionTimestamp": "2026-12-02T14:12:08Z",
+        "fetchedAt": "2026-12-03T02:39:53.586Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"

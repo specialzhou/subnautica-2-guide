@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:33:21.614Z",
+  "generatedAt": "2026-12-03T02:39:52.405Z",
   "count": 363,
   "entries": [
     {
@@ -3786,15 +3786,15 @@
       "title": "Collector Leviathan",
       "type": "Creature",
       "href": "guide/creatures/collector-leviathan.html",
-      "terms": "Collector Leviathan Aggressive Mobile Leviathans Tyrannoteuthis phobocoeus “Tyrant Squid of Fearful Curiosity” Karakorum Metal Farms Intermediary Basin",
+      "terms": "Collector Leviathan Aggressive Mobile Leviathans Tyrannoteuthis phobocoeus “Tyrant Squid of Fearful Curiosity” Collector Trove Karakorum Metal Farms Intermediary Basin Collection Zone Great Jaw Farms Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Collector_render.png/720px-Collector_render.png?09f51",
       "localizedTitles": {
         "zh-cn": "深渊巨触",
         "ru": "Левиафан-коллекционер"
       },
       "localizedTerms": {
-        "zh-cn": "喀喇昆仑金属农场 深渊巨触 Intermediary Basin 金属农场",
-        "ru": "Металлические фермы Каракорума Левиафан-коллекционер Intermediary Basin Металлическая ферма"
+        "zh-cn": "喀喇昆仑金属农场 深渊巨触 Intermediary Basin Collection Zone Great Jaw Farms Tar Trenches 金属农场 巨颚贝",
+        "ru": "Металлические фермы Каракорума Левиафан-коллекционер Intermediary Basin Collection Zone Great Jaw Farms Tar Trenches Металлическая ферма Устрица-живоглот"
       }
     },
     {
@@ -4266,7 +4266,7 @@
       "title": "Jellyfish B",
       "type": "Creature",
       "href": "guide/creatures/jellyfish-b.html",
-      "terms": "Jellyfish B Mobile Foragers Great Jaw Farms Homestead Ruins Tar Flats",
+      "terms": "Jellyfish B Passive Mobile Foragers Great Jaw Farms Homestead Ruins Tar Flats",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Jellyfish_B_render.png/720px-Jellyfish_B_render.png?7044b",
       "localizedTitles": {
         "zh-cn": "Jellyfish B",
@@ -4596,7 +4596,7 @@
       "title": "Rift Jelly",
       "type": "Creature",
       "href": "guide/creatures/rift-jelly.html",
-      "terms": "Rift Jelly Mobile Foragers Great Jaw Farms Tar Trenches",
+      "terms": "Rift Jelly Passive Mobile Foragers Great Jaw Farms Tar Trenches",
       "image": "https://wiki.subnautica.com/sn2/images/thumb/Rift_Jelly_render.png/720px-Rift_Jelly_render.png?5fdab",
       "localizedTitles": {
         "zh-cn": "Rift Jelly",

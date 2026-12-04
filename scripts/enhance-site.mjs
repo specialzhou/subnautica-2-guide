@@ -163,6 +163,75 @@ const relatedCopy = {
   ru: { heading: "Связанные справочники", browse: { items: "Все рецепты", creatures: "Все существа", vehicles: "Все транспорты", biomes: "Все биомы", resources: "Все ресурсы" }, fallback: { items: ["starter-planner.html", "Начать"], creatures: ["locations.html", "Ключевые места"], vehicles: ["vehicle-planner.html", "План транспорта"], biomes: ["locations.html", "Ключевые места"], resources: ["starter-materials.html", "Начальные материалы"] } },
 };
 const localizedName = (title, locale) => localizedNames[title]?.[locale] ?? title;
+// Hub 页（首页、合成表、群系、联机等）原来没有 related-records 内链区，
+// GA 显示这些页跳出率接近 100%。这里按页给一组相关链接，由 enhance 注入。
+// 相关链接必须落在同一语言内：中文访客点进英文页基本直接跳出，所以
+// href 先查 sitemap，目标页有对应语言版才加语言前缀，否则回落英文。
+let pagePathSet = new Set();
+const localizeHref = (href, locale) => (locale !== "en" && pagePathSet.has(`${locale}/${href}`) ? `${locale}/${href}` : href);
+const hubLinkLabels = {
+  "index.html": { en: "Home", "zh-cn": "首页", ru: "Главная" },
+  "crafting.html": { en: "All crafting recipes", "zh-cn": "全部合成配方", ru: "Все рецепты" },
+  "resources.html": { en: "Where to find every material", "zh-cn": "材料获取：每种资源在哪找", ru: "Где найти материалы" },
+  "blueprints.html": { en: "Blueprint checklist", "zh-cn": "蓝图清单", ru: "Список чертежей" },
+  "creatures.html": { en: "All creatures", "zh-cn": "全部生物", ru: "Все существа" },
+  "biomes.html": { en: "All biomes", "zh-cn": "全部生物群系", ru: "Все биомы" },
+  "vehicles.html": { en: "All vehicles", "zh-cn": "全部载具", ru: "Весь транспорт" },
+  "questions.html": { en: "Player questions", "zh-cn": "玩家问题", ru: "Вопросы игроков" },
+  "coop.html": { en: "Co-op reference", "zh-cn": "联机参考", ru: "Кооператив" },
+  "starter-planner.html": { en: "Start here", "zh-cn": "开局攻略", ru: "Начало игры" },
+  "starter-materials.html": { en: "Find starter materials", "zh-cn": "寻找开局材料", ru: "Поиск начальных материалов" },
+  "equipment-upgrades.html": { en: "Equipment upgrades", "zh-cn": "装备升级", ru: "Улучшения снаряжения" },
+  "vehicle-planner.html": { en: "Tadpole vehicle planner", "zh-cn": "蝌蚪号载具规划", ru: "План транспорта «Головастик»" },
+  "locations.html": { en: "Key locations", "zh-cn": "关键地点", ru: "Ключевые места" },
+  "base-building.html": { en: "Base building", "zh-cn": "基地建造", ru: "Строительство базы" },
+  "guide/items/index.html": { en: "All craftable items", "zh-cn": "全部可制作物品", ru: "Все создаваемые предметы" },
+  "guide/resources/index.html": { en: "All resources", "zh-cn": "全部材料", ru: "Все ресурсы" },
+  "guide/creatures/index.html": { en: "All creatures", "zh-cn": "全部生物", ru: "Все существа" },
+  "guide/biomes/index.html": { en: "All biomes", "zh-cn": "全部生物群系", ru: "Все биомы" },
+  "guide/vehicles/index.html": { en: "All vehicles", "zh-cn": "全部载具", ru: "Весь транспорт" },
+};
+const hubRelated = {
+  "index.html": ["crafting.html", "blueprints.html", "starter-planner.html", "questions.html", "biomes.html"],
+  "crafting.html": ["guide/items/index.html", "resources.html", "starter-materials.html", "blueprints.html", "equipment-upgrades.html"],
+  "resources.html": ["guide/resources/index.html", "crafting.html", "biomes.html", "starter-materials.html", "locations.html"],
+  "blueprints.html": ["crafting.html", "equipment-upgrades.html", "starter-planner.html", "locations.html", "guide/items/index.html"],
+  "creatures.html": ["guide/creatures/index.html", "biomes.html", "locations.html", "resources.html", "questions.html"],
+  "biomes.html": ["guide/biomes/index.html", "locations.html", "creatures.html", "resources.html", "starter-materials.html"],
+  "vehicles.html": ["guide/vehicles/index.html", "vehicle-planner.html", "equipment-upgrades.html", "locations.html", "base-building.html"],
+  "questions.html": ["starter-planner.html", "crafting.html", "blueprints.html", "biomes.html", "coop.html"],
+  "coop.html": ["base-building.html", "vehicle-planner.html", "starter-planner.html", "questions.html", "locations.html"],
+  "starter-planner.html": ["starter-materials.html", "blueprints.html", "crafting.html", "questions.html", "biomes.html"],
+  "starter-materials.html": ["starter-planner.html", "resources.html", "crafting.html", "biomes.html", "locations.html"],
+  "equipment-upgrades.html": ["blueprints.html", "crafting.html", "vehicle-planner.html", "resources.html", "questions.html"],
+  "vehicle-planner.html": ["vehicles.html", "guide/vehicles/index.html", "base-building.html", "locations.html", "equipment-upgrades.html"],
+  "base-building.html": ["crafting.html", "resources.html", "locations.html", "coop.html", "vehicle-planner.html"],
+  "locations.html": ["biomes.html", "creatures.html", "resources.html", "starter-materials.html", "questions.html"],
+  "guide/items/index.html": ["crafting.html", "guide/resources/index.html", "blueprints.html", "starter-planner.html", "equipment-upgrades.html"],
+  "guide/resources/index.html": ["resources.html", "guide/items/index.html", "crafting.html", "biomes.html", "starter-materials.html"],
+  "guide/creatures/index.html": ["creatures.html", "guide/biomes/index.html", "locations.html", "resources.html", "questions.html"],
+  "guide/biomes/index.html": ["biomes.html", "guide/creatures/index.html", "locations.html", "resources.html", "starter-materials.html"],
+  "guide/vehicles/index.html": ["vehicles.html", "vehicle-planner.html", "base-building.html", "locations.html", "equipment-upgrades.html"],
+  "story.html": ["index.html", "questions.html", "crafting.html"],
+  "oxygen.html": ["starter-planner.html", "equipment-upgrades.html", "crafting.html"],
+  "tools.html": ["crafting.html", "starter-planner.html", "questions.html"],
+};
+const buildHubRelated = (unlocalizedPath, locale) => {
+  const hrefs = hubRelated[unlocalizedPath];
+  if (!hrefs) return null;
+  const copy = relatedCopy[locale] ?? relatedCopy.en;
+  const seen = new Set();
+  const items = [];
+  for (const href of hrefs) {
+    const localized = localizeHref(href, locale);
+    if (seen.has(localized)) continue;
+    seen.add(localized);
+    const label = hubLinkLabels[href]?.[locale] ?? hubLinkLabels[href]?.en ?? href;
+    items.push(`<li><a href="${base}${localized}">${escapeHtml(label)}</a></li>`);
+  }
+  if (items.length < 2) return null;
+  return `<section class="related-records" aria-labelledby="related-records-title"><h2 id="related-records-title">${escapeHtml(copy.heading)}</h2><ul class="related-records__list">${items.join("")}</ul></section>`;
+};
 const buildRelatedRecords = (kind, id, locale) => {
   const copy = relatedCopy[locale] ?? relatedCopy.en;
   const links = [];
@@ -223,7 +292,7 @@ const buildRelatedRecords = (kind, id, locale) => {
     push(fbHref, fbText);
   }
   const MAX_LINKS = 8;
-  const listItems = links.slice(0, MAX_LINKS).map((link) => `<li><a href="${base}${link.href}">${escapeHtml(link.text)}</a></li>`).join("");
+  const listItems = links.slice(0, MAX_LINKS).map((link) => `<li><a href="${base}${localizeHref(link.href, locale)}">${escapeHtml(link.text)}</a></li>`).join("");
   return `<section class="related-records" aria-labelledby="related-records-title"><h2 id="related-records-title">${escapeHtml(copy.heading)}</h2><ul class="related-records__list">${listItems}</ul></section>`;
 };
 
@@ -459,6 +528,7 @@ const pagePaths = [...sitemap.matchAll(/<loc>https:\/\/specialzhou\.github\.io\/
   if (!value) return "index.html";
   return value.endsWith("/") ? `${value}index.html` : value;
 });
+pagePathSet = new Set(pagePaths);
 const mediaFigure = (image, locale) => {
   const text = locale === "zh-cn"
     ? { alt: `${image.title} 的 Subnautica 2 Wiki 图片`, image: "Wiki 图片", source: "原始文件", boundary: "非实机验证截图" }
@@ -604,6 +674,11 @@ for (const pagePath of [...new Set(pagePaths)]) {
       const hubString = JSON.stringify(hubJsonLd).replace(/</g, "\\u003c");
       html = html.replace("</body>", `<!-- hub-jsonld --><script type="application/ld+json">${hubString}</script><!-- /hub-jsonld -->\n</body>`);
     }
+    const hubRelatedSection = buildHubRelated(unlocalizedPath, locale);
+    if (hubRelatedSection) {
+      html = html.replace(/<section class="related-records"[^>]*>[\s\S]*?<\/section>/, "");
+      html = html.replace("</main>", () => `${hubRelatedSection}</main>`);
+    }
   }
   // 全站页脚挂上 5 个实体总览页，给它们可被抓取的内链入口（否则新页只存在于 sitemap 里）。
   html = html.replace(/<!-- index-links -->[\s\S]*?<!-- \/index-links -->/, "");
@@ -613,7 +688,7 @@ for (const pagePath of [...new Set(pagePaths)]) {
     ru: { heading: "Полные списки", labels: { items: "Все предметы", resources: "Все ресурсы", creatures: "Все существ", biomes: "Все биомы", vehicles: "Весь транспорт" } },
   };
   const copy = indexLinkCopy[locale] ?? indexLinkCopy.en;
-  const indexLinksHtml = `<!-- index-links --><nav class="index-links" aria-label="${copy.heading}"><p class="eyebrow">${copy.heading}</p><ul>${["items", "resources", "creatures", "biomes", "vehicles"].map((kind) => `<li><a href="${base}guide/${kind}/index.html">${copy.labels[kind]}</a></li>`).join("")}</ul></nav><!-- /index-links -->`;
+  const indexLinksHtml = `<!-- index-links --><nav class="index-links" aria-label="${copy.heading}"><p class="eyebrow">${copy.heading}</p><ul>${["items", "resources", "creatures", "biomes", "vehicles"].map((kind) => `<li><a href="${base}${localizeHref(`guide/${kind}/index.html`, locale)}">${copy.labels[kind]}</a></li>`).join("")}</ul></nav><!-- /index-links -->`;
   html = html.replace(/<\/footer>/, `${indexLinksHtml}</footer>`);
   html = html.replace("</body>", `<script defer src="${base}analytics.js?v=1"></script><script defer src="${base}search.js?v=5"></script></body>`);
   await writeFile(filePath, html);

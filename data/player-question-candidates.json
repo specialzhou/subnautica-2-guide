@@ -19,11 +19,11 @@
   },
   "detailCursor": 0,
   "collection": {
-    "attemptedAt": "2026-12-03T05:01:35.611Z",
+    "attemptedAt": "2026-12-04T05:57:27.468Z",
     "entriesCollected": 0,
     "degraded": true,
     "reason": "all-feeds-rejected",
-    "lastError": "https://www.reddit.com/r/Subnautica_2/new/.rss?limit=100: Reddit RSS request failed (429) for https://www.reddit.com/r/Subnautica_2/new/.rss?limit=100; https://www.reddit.com/r/Subnautica/new/.rss?limit=100: Reddit RSS request failed (404) for https://www.reddit.com/r/Subnautica/new/.rss?limit=100"
+    "lastError": "https://www.reddit.com/r/Subnautica_2/new/.rss?limit=100: Reddit RSS request failed (429) for https://www.reddit.com/r/Subnautica_2/new/.rss?limit=100; https://www.reddit.com/r/Subnautica/new/.rss?limit=100: Reddit RSS request failed (429) for https://www.reddit.com/r/Subnautica/new/.rss?limit=100"
   },
   "counts": {
     "total": 80,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:33:32.520Z",
+  "generatedAt": "2026-12-05T12:15:39.295Z",
   "count": 363,
   "entries": [
     {
@@ -456,15 +456,15 @@
       "title": "Biofuel Block",
       "type": "Item",
       "href": "guide/items/biofuel-block.html",
-      "terms": "Biofuel Block Processor Fibrous Pulp Processor Pent Processor Crab Feces",
+      "terms": "Biofuel Block Processor Fibrous Pulp Processor Pent Processor Crab Feces Processor Methane Clathrate",
       "image": null,
       "localizedTitles": {
         "zh-cn": "生物燃料块",
         "ru": "Биотопливный блок"
       },
       "localizedTerms": {
-        "zh-cn": "生物燃料块 纤维浆 螃蟹粪便 处理器 五角舱",
-        "ru": "Биотопливный блок Волокнистая масса Помет краба Переработчик Пятиугольный модуль"
+        "zh-cn": "Methane Clathrate 生物燃料块 纤维浆 螃蟹粪便 处理器 五角舱",
+        "ru": "Methane Clathrate Биотопливный блок Волокнистая масса Помет краба Переработчик Пятиугольный модуль"
       }
     },
     {

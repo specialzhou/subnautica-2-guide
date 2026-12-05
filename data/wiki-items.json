@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-04T04:33:30.066Z",
+  "generatedAt": "2026-12-05T12:15:36.190Z",
   "source": "https://wiki.subnautica.com/sn2/api.php",
   "license": {
     "name": "CC BY-NC-SA 3.0",
@@ -1209,15 +1209,27 @@
           "result": "Biofuel Block",
           "resultCount": "1",
           "craftingTime": "2:00"
+        },
+        {
+          "station": "Processor",
+          "ingredients": [
+            {
+              "item": "Methane Clathrate",
+              "count": "2"
+            }
+          ],
+          "result": "Biofuel Block",
+          "resultCount": "1",
+          "craftingTime": "2:00"
         }
       ],
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Biofuel_Block",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Biofuel_Block&oldid=30100",
-        "revisionId": 30100,
-        "revisionTimestamp": "2026-12-01T15:53:57Z",
-        "fetchedAt": "2026-12-01T21:33:20.808Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Biofuel_Block&oldid=31832",
+        "revisionId": 31832,
+        "revisionTimestamp": "2026-12-05T03:19:17Z",
+        "fetchedAt": "2026-12-05T12:15:38.481Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -3290,10 +3302,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/EMT_Tool",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=EMT_Tool&oldid=31390",
-        "revisionId": 31390,
-        "revisionTimestamp": "2026-12-01T23:57:02Z",
-        "fetchedAt": "2026-12-03T02:39:51.773Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=EMT_Tool&oldid=31771",
+        "revisionId": 31771,
+        "revisionTimestamp": "2026-12-04T08:33:53Z",
+        "fetchedAt": "2026-12-05T12:15:38.486Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -6003,10 +6015,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Modification_Station",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Modification_Station&oldid=31374",
-        "revisionId": 31374,
-        "revisionTimestamp": "2026-12-01T23:12:08Z",
-        "fetchedAt": "2026-12-03T02:39:51.774Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Modification_Station&oldid=31834",
+        "revisionId": 31834,
+        "revisionTimestamp": "2026-12-05T03:34:58Z",
+        "fetchedAt": "2026-12-05T12:15:38.488Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -9906,10 +9918,10 @@
       "source": {
         "type": "official-community-wiki",
         "pageUrl": "https://wiki.subnautica.com/sn2/Tadpole_Depth_Module_Mk._2",
-        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Depth_Module_Mk._2&oldid=31348",
-        "revisionId": 31348,
-        "revisionTimestamp": "2026-12-01T21:19:52Z",
-        "fetchedAt": "2026-12-01T21:33:20.821Z",
+        "permanentUrl": "https://wiki.subnautica.com/sn2/index.php?title=Tadpole_Depth_Module_Mk._2&oldid=31828",
+        "revisionId": 31828,
+        "revisionTimestamp": "2026-12-05T01:15:29Z",
+        "fetchedAt": "2026-12-05T12:15:38.494Z",
         "license": {
           "name": "CC BY-NC-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"

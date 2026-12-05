@@ -1,103 +1,40 @@
 {
   "schemaVersion": "1.0.0",
-  "detectedAt": "2026-12-04T04:33:30.066Z",
+  "detectedAt": "2026-12-05T12:15:36.190Z",
   "changes": [
     {
-      "id": "dive-elevator",
-      "title": "Dive Elevator",
+      "id": "biofuel-block",
+      "title": "Biofuel Block",
       "change": "updated",
-      "previousRevisionId": 29584,
-      "revisionId": 31739,
+      "previousRevisionId": 30100,
+      "revisionId": 31832,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
     {
-      "id": "flashlight",
-      "title": "Flashlight",
+      "id": "emt-tool",
+      "title": "EMT Tool",
       "change": "updated",
-      "previousRevisionId": 29913,
-      "revisionId": 31691,
+      "previousRevisionId": 31390,
+      "revisionId": 31771,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
     {
-      "id": "habitat-builder",
-      "title": "Habitat Builder",
+      "id": "modification-station",
+      "title": "Modification Station",
       "change": "updated",
-      "previousRevisionId": 31373,
-      "revisionId": 31692,
+      "previousRevisionId": 31374,
+      "revisionId": 31834,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     },
     {
-      "id": "repair-tool",
-      "title": "Repair Tool",
+      "id": "tadpole-depth-module-mk-2",
+      "title": "Tadpole Depth Module Mk. 2",
       "change": "updated",
-      "previousRevisionId": 31330,
-      "revisionId": 31693,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "resource-crusher",
-      "title": "Resource Crusher",
-      "change": "updated",
-      "previousRevisionId": 30234,
-      "revisionId": 31578,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "scanner",
-      "title": "Scanner",
-      "change": "updated",
-      "previousRevisionId": 30022,
-      "revisionId": 31690,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "sonic-resonator",
-      "title": "Sonic Resonator",
-      "change": "updated",
-      "previousRevisionId": 29919,
-      "revisionId": 31688,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "tadpole-dock",
-      "title": "Tadpole Dock",
-      "change": "updated",
-      "previousRevisionId": 24707,
-      "revisionId": 31569,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "troilite",
-      "title": "Troilite",
-      "change": "updated",
-      "previousRevisionId": 31329,
-      "revisionId": 31706,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "vehicle-fabricator",
-      "title": "Vehicle Fabricator",
-      "change": "updated",
-      "previousRevisionId": 29641,
-      "revisionId": 31568,
-      "previousStatus": "wiki-backed",
-      "status": "wiki-backed"
-    },
-    {
-      "id": "wakemaker",
-      "title": "Wakemaker",
-      "change": "updated",
-      "previousRevisionId": 29923,
-      "revisionId": 31689,
+      "previousRevisionId": 31348,
+      "revisionId": 31828,
       "previousStatus": "wiki-backed",
       "status": "wiki-backed"
     }
